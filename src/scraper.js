@@ -285,6 +285,51 @@ async function scrapeReliefWeb() {
 }
 
 /**
+ * Live Source 4: Hacker News Algolia Public API (Tech Jobs, Internships, Fellowships & Scholarships)
+ */
+async function scrapeHackerNews() {
+  const url = 'https://hn.algolia.com/api/v1/search_by_date?query=hiring%20OR%20internship%20OR%20fellowship%20OR%20scholarship&tags=story&hitsPerPage=12';
+  const res = await fetchWithTimeout(url);
+  const data = await res.json();
+  const hits = Array.isArray(data.hits) ? data.hits : [];
+
+  return hits
+    .filter((h) => h && h.title && (h.url || h.objectID))
+    .slice(0, 10)
+    .map((h) => {
+      const link = sanitizeHttpUrl(h.url || `https://news.ycombinator.com/item?id=${h.objectID}`);
+      const title = sanitizeText(h.title, 140);
+      const cat = detectCategoryFromText(title, 'jobs');
+      const isIndia = /\bindia\b|\bbengaluru\b|\bbangalore\b|\bhyderabad\b|\bmumbai\b|\bdelhi\b/i.test(title);
+      const isAsia = /\bsingapore\b|\bjapan\b|\btokyo\b|\bkorea\b|\basia\b|\btaiwan\b/i.test(title);
+      return {
+        id: makeStableId('hn', h.objectID || link),
+        title,
+        organization: sanitizeText(h.author ? `HN Community (${h.author})` : 'Hacker News Board', 100),
+        category: cat,
+        region: isIndia ? 'India' : isAsia ? 'Asia' : 'International',
+        location: isIndia ? 'India / Remote' : isAsia ? 'Asia / Remote' : 'Global / Remote',
+        deadline: 'Rolling',
+        deadlineLabel: 'Live Post (Apply Early)',
+        funding: 'Verify on official link',
+        qualifications: 'Community-shared tech role, internship, fellowship, or scholarship — verify details on the linked page.',
+        description: sanitizeText(h.story_text || `Live opportunity spotted on Hacker News: ${title}`, 320),
+        applicationSteps: [
+          'Open the linked announcement and check role/program requirements.',
+          'Apply directly on the official portal or email listed in the post.',
+        ],
+        tags: ['Live Scraped', 'Hacker News', cat],
+        url: link,
+        source: 'Hacker News Live Feed',
+        verified: false,
+        featured: false,
+        createdAt: h.created_at || new Date().toISOString(),
+      };
+    })
+    .filter((item) => item.url && item.title);
+}
+
+/**
  * Custom HTML Web Scraper using Cheerio (with strict SSRF protection).
  */
 async function scrapeCustomUrl({ url, name, category = 'scholarships', region = 'International' }) {
@@ -432,6 +477,7 @@ async function runFullScrape({ notify = true } = {}) {
       { name: 'Remotive Jobs API', fn: scrapeRemotive },
       { name: 'Arbeitnow Jobs API', fn: scrapeArbeitnow },
       { name: 'ReliefWeb Fellowships/Research API', fn: scrapeReliefWeb },
+      { name: 'Hacker News Live Feed', fn: scrapeHackerNews },
     ];
 
     const customSources = getCustomSources();

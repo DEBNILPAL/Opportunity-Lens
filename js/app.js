@@ -944,6 +944,36 @@
     }
   }
 
+  async function showNativePopup({ title, body, url = '/', tag = 'opportunity-lens-alert' }) {
+    if (!('Notification' in window) || Notification.permission !== 'granted') return false;
+    const options = {
+      body: body || 'New opportunity update available on Opportunity Lens.',
+      icon: '/images/icon-192.png',
+      badge: '/images/icon-192.png',
+      vibrate: [150, 80, 150],
+      tag,
+      renotify: true,
+      data: { url },
+    };
+    try {
+      if ('serviceWorker' in navigator) {
+        const reg = await navigator.serviceWorker.getRegistration();
+        if (reg && reg.showNotification) {
+          await reg.showNotification(title || 'Opportunity Lens', options);
+          return true;
+        }
+      }
+      const n = new Notification(title || 'Opportunity Lens', options);
+      n.onclick = () => {
+        window.focus();
+        if (url && url !== '/') window.location.href = url;
+      };
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
   // --- NOTIFICATIONS & WEB PUSH ---
   async function loadNotifications() {
     try {
@@ -952,9 +982,19 @@
       const badge = document.getElementById('notifUnreadBadge');
       const list = document.getElementById('notifDropdownList');
       const unread = data.unread || 0;
+      const items = Array.isArray(data.items) ? data.items : [];
 
       if (unread > state.lastKnownNotifCount && state.lastKnownNotifCount > 0) {
         playAlertChime();
+        const newest = items.find((n) => !n.read) || items[0];
+        if (newest) {
+          showNativePopup({
+            title: newest.title,
+            body: newest.body,
+            url: newest.url || '/',
+            tag: newest.id,
+          });
+        }
       }
       state.lastKnownNotifCount = unread;
 
@@ -964,7 +1004,6 @@
       }
 
       if (list) {
-        const items = Array.isArray(data.items) ? data.items : [];
         if (items.length === 0) {
           list.innerHTML = `<div class="p-3 text-center text-muted small">No alerts yet. Click <strong>Test Alert</strong> or run a live scrape!</div>`;
         } else {
@@ -1022,14 +1061,27 @@
   }
 
   async function sendTestNotification() {
+    if ('Notification' in window && Notification.permission === 'default') {
+      await Notification.requestPermission().catch(() => {});
+    }
     try {
       await fetch('/api/push/test', { method: 'POST' });
-      playAlertChime();
-      toast('Test alert sent!');
-      await loadNotifications();
     } catch {
-      toast('Could not send test notification.');
+      // still show local native popup even if backend push endpoint is cold
     }
+    const popped = await showNativePopup({
+      title: 'Opportunity Lens Alerts Active!',
+      body: 'You will receive instant pop-up alerts on this device whenever new opportunities arrive.',
+      url: '/',
+      tag: `test-${Date.now()}`,
+    });
+    playAlertChime();
+    toast(
+      popped
+        ? 'Native pop-up notification triggered on this device!'
+        : 'Alert logged in Notification Bell! Click "Enable Push" to allow OS pop-ups.'
+    );
+    await loadNotifications();
   }
 
   async function markAllNotificationsRead() {
