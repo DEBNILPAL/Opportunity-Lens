@@ -8,7 +8,10 @@ const { buildSeedOpportunities } = require('./seedData');
 const { validateSafeExternalUrl, sanitizeText, sanitizeHttpUrl } = require('./security');
 const { broadcastPush } = require('./pushService');
 
-const DATA_DIR = path.join(__dirname, '..', 'data');
+const os = require('os');
+const DATA_DIR = process.env.VERCEL
+  ? path.join(os.tmpdir(), 'opportunity-lens-data')
+  : path.join(__dirname, '..', 'data');
 const DB_FILE = path.join(DATA_DIR, 'opportunities.json');
 const SOURCES_FILE = path.join(DATA_DIR, 'sources.json');
 const LOG_FILE = path.join(DATA_DIR, 'scrape-log.json');

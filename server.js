@@ -215,6 +215,20 @@ app.post('/api/scrape/run', scrapeLimiter, async (req, res) => {
   }
 });
 
+// Vercel Cron endpoint (daily automated refresh)
+app.get('/api/scrape/cron', async (req, res) => {
+  const cronSecret = process.env.CRON_SECRET;
+  if (cronSecret && req.headers.authorization !== `Bearer ${cronSecret}`) {
+    return res.status(401).json({ error: 'Unauthorized cron request' });
+  }
+  try {
+    const result = await runFullScrape({ notify: true });
+    return res.json({ ok: true, result });
+  } catch {
+    return res.status(500).json({ error: 'Scheduled scrape failed.' });
+  }
+});
+
 app.post('/api/scrape/custom', scrapeLimiter, async (req, res) => {
   try {
     const { name, url, category = 'scholarships', region = 'International', saveSource = true } = req.body || {};
@@ -462,20 +476,24 @@ app.use((req, res) => {
   return res.status(404).sendFile(path.join(__dirname, 'index.html'));
 });
 
-// Start server + scheduled background scraper
-app.listen(PORT, () => {
-  console.log(`\n🚀 Opportunity Lens running at http://localhost:${PORT}`);
-  console.log(`👤 Built & Created by Debnil Pal`);
-  console.log(`🤖 Gemini AI: ${aiService.isAiConfigured() ? `Configured (${aiService.getModel()})` : 'Not set yet (add GEMINI_API_KEY in .env)'}`);
-  console.log(`🕷️  Auto-scrape interval: every ${SCRAPE_INTERVAL_MINUTES} minutes\n`);
+// Start server + scheduled background scraper only when run directly (not on Vercel serverless)
+if (require.main === module && !process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`\n🚀 Opportunity Lens running at http://localhost:${PORT}`);
+    console.log(`👤 Built & Created by Debnil Pal`);
+    console.log(`🤖 Gemini AI: ${aiService.isAiConfigured() ? `Configured (${aiService.getModel()})` : 'Not set yet (add GEMINI_API_KEY in .env)'}`);
+    console.log(`🕷️  Auto-scrape interval: every ${SCRAPE_INTERVAL_MINUTES} minutes\n`);
 
-  // Kick off background scrape shortly after boot (non-blocking)
-  setTimeout(() => {
-    runFullScrape({ notify: false }).catch(() => {});
-  }, 4000);
+    // Kick off background scrape shortly after boot (non-blocking)
+    setTimeout(() => {
+      runFullScrape({ notify: false }).catch(() => {});
+    }, 4000);
 
-  // Schedule recurring live scrapes with push alerts on new opportunities
-  setInterval(() => {
-    runFullScrape({ notify: true }).catch(() => {});
-  }, SCRAPE_INTERVAL_MINUTES * 60 * 1000);
-});
+    // Schedule recurring live scrapes with push alerts on new opportunities
+    setInterval(() => {
+      runFullScrape({ notify: true }).catch(() => {});
+    }, SCRAPE_INTERVAL_MINUTES * 60 * 1000);
+  });
+}
+
+module.exports = app;

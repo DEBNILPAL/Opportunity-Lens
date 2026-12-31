@@ -1,0 +1,11 @@
+# Never upload secrets or local runtime data to Vercel
+.env
+.env.*
+!.env.example
+data/vapid.json
+data/subscriptions.json
+data/scrape-log.json
+*.log
+.git
+.gitignore
+node_modules
