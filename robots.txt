@@ -5,4 +5,4 @@ Disallow: /src/
 Disallow: /data/
 Disallow: /.env
 
-Sitemap: https://opportunity-lens-theta.vercel.app/sitemap.xml
+Sitemap: https://opportunity-lens-one.vercel.app/sitemap.xml
