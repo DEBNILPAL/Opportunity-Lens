@@ -1,0 +1,1758 @@
+[
+  {
+    "id": "seed-pm-internship-india",
+    "title": "PM Internship Scheme (Ministry of Corporate Affairs)",
+    "organization": "Government of India (MCA)",
+    "category": "internships",
+    "region": "India",
+    "location": "Pan India (Top 500 Companies)",
+    "deadline": "Rolling",
+    "deadlineLabel": "Cohort-Based (Apply on Official Portal)",
+    "funding": "₹5,000/month Stipend + ₹6,000 One-Time Grant + Insurance",
+    "qualifications": "Indian youth aged 21–24 not in full-time employment/education; Class 10/12, ITI, Diploma, or Graduate (excluding IIT/IIM/premier institutes per guidelines).",
+    "description": "Flagship Government of India scheme offering 12-month real-world paid corporate internships across India’s top 500 companies in IT, Manufacturing, Finance, Energy, and Consulting.",
+    "applicationSteps": [
+      "Register using Aadhaar/e-KYC on pminternship.mca.gov.in.",
+      "Build your profile with qualifications, skills, and preferred locations.",
+      "Apply to up to 5 internship opportunities matching your background."
+    ],
+    "tags": [
+      "India",
+      "PM Internship",
+      "Govt Internship",
+      "Paid",
+      "Freshers"
+    ],
+    "url": "https://pminternship.mca.gov.in/",
+    "source": "Verified India Official Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-isi-kolkata-internship",
+    "title": "ISI Kolkata & Delhi Summer/Winter Research Internships",
+    "organization": "Indian Statistical Institute (ISI)",
+    "category": "internships",
+    "region": "India",
+    "location": "Kolkata, Delhi, Bengaluru, Chennai",
+    "deadline": "2027-03-15",
+    "deadlineLabel": "Mar–Apr (Summer) / Oct (Winter)",
+    "funding": "Project Stipend (varies by unit/grant)",
+    "qualifications": "B.Stat/B.Math/B.Sc/B.Tech/M.Stat/M.Sc students strong in Statistics, Math, Machine Learning, Computer Vision, or Cryptography.",
+    "description": "Conduct research with eminent statisticians and computer scientists at ISI units including CVPR, ECSU, Applied Statistics, and Theoretical Statistics.",
+    "applicationSteps": [
+      "Check official ISI summer/winter internship announcements on isical.ac.in.",
+      "For direct lab projects, cold mail faculty in your research unit with CV & transcripts.",
+      "Highlight coursework or projects in Probability, ML, Vision, or Algorithms."
+    ],
+    "tags": [
+      "India",
+      "ISI",
+      "Statistics",
+      "AI/ML",
+      "Summer/Winter Research"
+    ],
+    "url": "https://www.isical.ac.in/",
+    "source": "Verified India Official Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-asia-nus-astar",
+    "title": "A*STAR SIPGA Research Internship (Singapore)",
+    "organization": "Agency for Science, Technology and Research (A*STAR)",
+    "category": "internships",
+    "region": "Asia",
+    "location": "Singapore",
+    "deadline": "2027-02-28",
+    "deadlineLabel": "Quarterly / Rolling Intake",
+    "funding": "SGD 2,000/month Stipend",
+    "qualifications": "3rd/4th year Undergraduate or Master’s students in STEM (CS, AI, Bio, Physics, Engineering) with strong academic standing.",
+    "description": "Work for 2–6 months in world-class A*STAR research institutes in Singapore alongside leading scientists in AI, genomics, robotics, and materials.",
+    "applicationSteps": [
+      "Explore open SIPGA projects on the A*STAR portal.",
+      "Submit CV, academic transcripts, and select up to 3 preferred labs.",
+      "Shortlisted candidates undergo a brief online interview."
+    ],
+    "tags": [
+      "Asia",
+      "Singapore",
+      "A*STAR",
+      "Paid Internship",
+      "STEM"
+    ],
+    "url": "https://www.a-star.edu.sg/Scholarships/for-undergraduate-studies/singapore-international-pre-graduate-award-sipga",
+    "source": "Verified Asia Official Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-asia-oist-japan",
+    "title": "OIST Research Internship Program (Japan)",
+    "organization": "Okinawa Institute of Science & Technology (OIST)",
+    "category": "internships",
+    "region": "Asia",
+    "location": "Okinawa, Japan",
+    "deadline": "2027-04-15",
+    "deadlineLabel": "Apr 15 (Fall) / Oct 15 (Spring)",
+    "funding": "2,400 JPY/day + Free Accommodation + Round-Trip Flights + Visa",
+    "qualifications": "Final 2 years of Bachelor’s or Master’s students in Physics, CS, AI, Neuroscience, Math, Chemistry, or Biology. Open to all nationalities.",
+    "description": "Fully funded 2–6 month research internship conducted entirely in English at one of Asia’s fastest-rising international graduate universities.",
+    "applicationSteps": [
+      "Prepare Statement of Purpose, CV, transcripts, and 1–3 recommendation letters.",
+      "Choose up to 3 OIST research units.",
+      "Submit on the OIST admissions portal before the biannual deadline."
+    ],
+    "tags": [
+      "Asia",
+      "Japan",
+      "Fully Funded",
+      "Research Internship",
+      "English"
+    ],
+    "url": "https://admissions.oist.jp/apply-research-internship",
+    "source": "Verified Asia Official Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-asia-mext-japan",
+    "title": "MEXT Japanese Government Scholarship (Research / MS / PhD)",
+    "organization": "Ministry of Education (MEXT), Japan",
+    "category": "scholarships",
+    "region": "Asia",
+    "location": "Japan (UTokyo, Kyoto, Osaka, Tokyo Tech & more)",
+    "deadline": "2027-05-15",
+    "deadlineLabel": "Annual (Apr–May Embassy Track)",
+    "funding": "143,000–145,000 JPY/month + Full Tuition Waiver + Airfare",
+    "qualifications": "Bachelor’s degree holder under 35 years old with strong academic merit and clear research plan (no Japanese language mandatory for English tracks).",
+    "description": "Japan’s flagship fully funded national scholarship for Master’s, PhD, and research students at top Japanese universities.",
+    "applicationSteps": [
+      "Check Embassy of Japan in India (or your home country) guidelines in April.",
+      "Submit research proposal, transcripts, health certificate, and application forms.",
+      "Clear written screening, interview, and obtain university Letter of Acceptance."
+    ],
+    "tags": [
+      "Asia",
+      "Japan",
+      "MEXT",
+      "Fully Funded",
+      "MS/PhD"
+    ],
+    "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+    "source": "Verified Asia Official Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-asia-kaust-vsrp",
+    "title": "KAUST Visiting Student Research Program (VSRP)",
+    "organization": "King Abdullah University of Science & Technology",
+    "category": "internships",
+    "region": "Asia",
+    "location": "Thuwal, Saudi Arabia (Asia)",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling Admissions Year-Round",
+    "funding": "$1,000 USD/month + Free Housing + Airfare + Health Insurance",
+    "qualifications": "3rd/4th year Bachelor’s or Master’s students with GPA ≥ 3.5/4.0 (approx. 8.2/10) in STEM fields.",
+    "description": "3–6 month fully funded international research internship on cutting-edge AI, Data Science, Marine, Energy, and Bioengineering projects.",
+    "applicationSteps": [
+      "Browse open VSRP projects on vsrp.kaust.edu.sa.",
+      "Submit CV, transcripts, Statement of Purpose, and recommendation letter.",
+      "Complete a faculty interview and receive travel/visa sponsorship."
+    ],
+    "tags": [
+      "Asia",
+      "Middle East",
+      "Fully Funded",
+      "Research Internship"
+    ],
+    "url": "https://vsrp.kaust.edu.sa/",
+    "source": "Verified Asia Official Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-daad-epos",
+    "title": "DAAD EPOS & Study Scholarships (Germany)",
+    "organization": "DAAD — German Academic Exchange Service",
+    "category": "scholarships",
+    "region": "International",
+    "location": "Germany (Multiple Universities)",
+    "deadline": "2027-02-15",
+    "deadlineLabel": "Feb 15, 2027",
+    "funding": "€934–€1,300/month + Travel & Health Insurance",
+    "qualifications": "Bachelor’s degree with strong academic record; English/German proficiency (IELTS/TOEFL/TestDaF).",
+    "description": "Fully funded scholarships for international graduates to pursue Master’s or PhD degrees in Engineering, CS, Natural Sciences, Economics, and Public Policy at top German universities.",
+    "applicationSteps": [
+      "Shortlist up to 3 eligible DAAD-approved Master’s or PhD programs.",
+      "Prepare CV (Europass), Statement of Purpose, transcripts, and 2 recommendation letters.",
+      "Submit directly to the chosen university or via the DAAD portal before each course deadline."
+    ],
+    "tags": [
+      "Germany",
+      "Fully Funded",
+      "MS/PhD",
+      "STEM",
+      "International"
+    ],
+    "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-fulbright-nehru",
+    "title": "Fulbright-Nehru Master’s & Research Fellowships",
+    "organization": "USIEF (United States-India Educational Foundation)",
+    "category": "scholarships",
+    "region": "International",
+    "location": "United States (Leading US Universities)",
+    "deadline": "2027-05-15",
+    "deadlineLabel": "May 15, 2027",
+    "funding": "Full Tuition + Living Stipend + Airfare + Visa Support",
+    "qualifications": "Indian citizen with 4-year Bachelor’s (or Master’s) degree, 3+ years work/research experience for Master’s track, strong leadership potential.",
+    "description": "Flagship Indo-US exchange scholarship supporting outstanding Indian students, researchers, and professionals for graduate study and doctoral research in the United States.",
+    "applicationSteps": [
+      "Review specific track eligibility (Master’s, Doctoral Research, or Academic Excellence).",
+      "Complete the online USIEF application with personal statement, study objectives, and 3 LORs.",
+      "Appear for TOEFL/GRE and the shortlist interview if selected."
+    ],
+    "tags": [
+      "USA",
+      "India",
+      "Fully Funded",
+      "Master’s",
+      "PhD"
+    ],
+    "url": "https://www.usief.org.in/Fulbright-Nehru-Fellowships.aspx",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-pmrf-india",
+    "title": "Prime Minister’s Research Fellowship (PMRF)",
+    "organization": "Ministry of Education, Government of India",
+    "category": "fellowships",
+    "region": "India",
+    "location": "IITs, IISc, IISERs & Top Central Universities",
+    "deadline": "2027-03-20",
+    "deadlineLabel": "Mar 20, 2027",
+    "funding": "₹70,000–₹80,000/month + ₹2,00,000/year Research Grant",
+    "qualifications": "B.Tech/BS/M.Sc/M.Tech graduates with CGPA ≥ 8.0 (Direct or Lateral Entry) pursuing PhD at PMRF-granting institutions.",
+    "description": "India’s highest-value doctoral fellowship attracting top engineering and science talent to conduct cutting-edge research at IISc, IITs, IISERs, and NITs.",
+    "applicationSteps": [
+      "Check eligibility under Direct Entry or Lateral Entry cycle.",
+      "Secure nomination/endorsement from your host institute (IISc/IIT/IISER).",
+      "Upload research proposal, publications, transcripts, and referees."
+    ],
+    "tags": [
+      "India",
+      "PhD",
+      "IIT/IISc",
+      "High Stipend",
+      "Research"
+    ],
+    "url": "https://www.pmrf.in/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-iasc-srfp",
+    "title": "IASc–INSA–NASI Summer Research Fellowship",
+    "organization": "Indian Academy of Sciences, INSA & NASI",
+    "category": "fellowships",
+    "region": "India",
+    "location": "IISc, IITs, IISERs, CSIR Labs across India",
+    "deadline": "2027-01-31",
+    "deadlineLabel": "Jan 31, 2027",
+    "funding": "Monthly Fellowship Stipend + Travel Reimbursement",
+    "qualifications": "Undergraduate (2nd yr+), Master’s students, and teachers in Science, Engineering, and Medicine at recognized Indian institutions.",
+    "description": "Two-month summer research fellowship allowing students to work directly with eminent scientists and academy fellows across India’s premier research laboratories.",
+    "applicationSteps": [
+      "Choose your subject area and up to 6 preferred guides from the portal.",
+      "Write a crisp 150–250 word write-up on what you wish to learn and achieve.",
+      "Submit online along with teacher recommendation email."
+    ],
+    "tags": [
+      "India",
+      "Summer Fellowship",
+      "B.Sc/B.Tech/M.Sc",
+      "Research"
+    ],
+    "url": "https://webjapps.ias.ac.in/fellowship2026/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-mitacs-globalink",
+    "title": "Mitacs Globalink Research Internship (Canada)",
+    "organization": "Mitacs Canada",
+    "category": "internships",
+    "region": "International",
+    "location": "Canada (70+ Universities)",
+    "deadline": "2027-09-17",
+    "deadlineLabel": "Sep 17, 2027 (Annual)",
+    "funding": "Fully Funded (Airfare + Housing + Stipend + Insurance)",
+    "qualifications": "Full-time undergraduate students from eligible countries (including India) with 1–3 semesters remaining, strong GPA (≥80%).",
+    "description": "Competitive 12-week summer research internship pairing top undergraduates with Canadian university faculty on cutting-edge projects across all disciplines.",
+    "applicationSteps": [
+      "Register on the Mitacs Globalink portal when applications open in August.",
+      "Select 3 to 7 research projects across at least 3 Canadian provinces.",
+      "Upload transcripts, CV, reference letter, and answer research interest prompts."
+    ],
+    "tags": [
+      "Canada",
+      "Undergraduate",
+      "Fully Funded",
+      "Summer Internship"
+    ],
+    "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-cern-openlab",
+    "title": "CERN Openlab & Technical Summer Student Programme",
+    "organization": "CERN (European Organization for Nuclear Research)",
+    "category": "internships",
+    "region": "International",
+    "location": "Geneva, Switzerland",
+    "deadline": "2027-01-26",
+    "deadlineLabel": "Jan 26, 2027",
+    "funding": "90–94 CHF/day Tax-Free + Travel Allowance + Insurance",
+    "qualifications": "B.Sc./M.Sc. students in Computer Science, Physics, Engineering, or Mathematics with strong programming/systems skills.",
+    "description": "Spend 8–13 weeks working in Geneva with CERN researchers and engineers on large-scale computing, AI, physics simulations, and distributed systems.",
+    "applicationSteps": [
+      "Prepare English CV, academic transcripts, and 2 reference letters.",
+      "Apply directly on CERN SmartRecruiters careers portal.",
+      "Highlight open-source, Linux, C++/Python, or research project experience."
+    ],
+    "tags": [
+      "Switzerland",
+      "CERN",
+      "CS/Physics",
+      "Paid Internship"
+    ],
+    "url": "https://openlab.cern/education",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": true,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-niti-aayog-internship",
+    "title": "NITI Aayog Official Government Internship Scheme",
+    "organization": "NITI Aayog — Government of India",
+    "category": "internships",
+    "region": "India",
+    "location": "New Delhi, India",
+    "deadline": "Rolling",
+    "deadlineLabel": "Opens 1st–10th of Every Month",
+    "funding": "Official Govt Certificate & Policy Exposure (Unpaid)",
+    "qualifications": "UG (completed 2nd yr / 4th sem), PG, or PhD students from recognized Indian/foreign universities with ≥85% (UG) / ≥70% (PG).",
+    "description": "Work directly with NITI Aayog verticals on Data Analytics, AI Policy, Economics, Public Policy, Infrastructure, Education, and Sustainable Development.",
+    "applicationSteps": [
+      "Apply strictly between the 1st and 10th of each month on the NITI Aayog portal.",
+      "Select your preferred vertical/division and duration (6 weeks to 6 months).",
+      "Upload marksheets and wait for email confirmation before joining."
+    ],
+    "tags": [
+      "India",
+      "Govt Internship",
+      "Policy",
+      "Data",
+      "Monthly Cycle"
+    ],
+    "url": "https://workforindia.niti.gov.in/intern/InternshipEntry/homepage.aspx",
+    "source": "Verified India Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-isro-drdo-internship",
+    "title": "ISRO & DRDO Student Research Internships & Projects",
+    "organization": "ISRO / DRDO Labs (Govt. of India)",
+    "category": "internships",
+    "region": "India",
+    "location": "Bengaluru, Sriharikota, Hyderabad, Delhi & Pan India",
+    "deadline": "Rolling",
+    "deadlineLabel": "Seasonal (Summer & Winter Cohorts)",
+    "funding": "National Lab Exposure (Select Labs Offer Stipend)",
+    "qualifications": "Indian citizens pursuing B.E./B.Tech, M.Sc., or M.Tech in CS, ECE, Aerospace, Mechanical, Physics, or Math with strong academic record.",
+    "description": "Hands-on research projects and summer/winter internships at India’s premier space and defense research centers (VSSC, SAC, URSC, IIRS, DRDO Labs).",
+    "applicationSteps": [
+      "Check individual ISRO center portals (e.g. VSSC, URSC, IIRS) and DRDO lab notices.",
+      "Obtain a NOC / bonafide recommendation letter from your college HoD.",
+      "Submit project proposal and transcripts ahead of summer (Mar) or winter (Oct) windows."
+    ],
+    "tags": [
+      "India",
+      "ISRO",
+      "DRDO",
+      "Govt Internship",
+      "Winter/Summer Research"
+    ],
+    "url": "https://www.isro.gov.in/Internship.html",
+    "source": "Verified India Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-nit-summer-winter",
+    "title": "NIT Trichy, NIT Surathkal & NIT Warangal Summer/Winter Internships",
+    "organization": "National Institutes of Technology (NITs)",
+    "category": "internships",
+    "region": "India",
+    "location": "Trichy, Surathkal, Warangal, Rourkela & Pan India",
+    "deadline": "2027-04-05",
+    "deadlineLabel": "Mar–Apr (Summer) / Oct–Nov (Winter)",
+    "funding": "₹5,000–₹10,000/month (Select Funded Projects) + Certificate",
+    "qualifications": "B.Tech/BE/M.Sc/MCA students from recognized institutes with CGPA ≥ 7.5 (varies by NIT department).",
+    "description": "Official 6–8 week summer and winter research internships across NIT engineering, CS, AI, ECE, and science departments.",
+    "applicationSteps": [
+      "Track individual NIT internship portals (e.g., NITK, NITT, NIT Rourkela SIP).",
+      "Prepare CV, bonafide letter, transcripts, and short statement of interest.",
+      "Email department faculty directly if the lab offers rolling projects."
+    ],
+    "tags": [
+      "India",
+      "NIT",
+      "Winter/Summer Research",
+      "Engineering",
+      "B.Tech"
+    ],
+    "url": "https://www.nitt.edu/",
+    "source": "Verified India Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-iit-delhi-kanpur-surge",
+    "title": "IIT Kanpur SURGE & IIT Delhi / Kharagpur / Roorkee Internships",
+    "organization": "IIT Kanpur, IIT Delhi, IIT Kharagpur, IIT Roorkee",
+    "category": "internships",
+    "region": "India",
+    "location": "Kanpur, Delhi, Kharagpur, Roorkee",
+    "deadline": "2027-02-20",
+    "deadlineLabel": "Feb–Mar (Summer) / Oct (Winter)",
+    "funding": "Stipend / Hostel Accommodation (Program-Dependent)",
+    "qualifications": "2nd/3rd year B.Tech/BS/B.Sc or 1st year M.Sc/M.Tech students (both IIT and non-IIT tracks available).",
+    "description": "Prestigious IIT undergraduate research programs (SURGE at IITK, SPARK at IITR, SRIP at IITD/IITKGP) offering mentored lab projects and winter research stays.",
+    "applicationSteps": [
+      "Register on each IIT’s official summer/winter portal (e.g. surge.iitk.ac.in, spark.iitr.ac.in).",
+      "Select faculty mentors matching your research skills.",
+      "Upload academic transcripts, recommendation letter, and concise research statement."
+    ],
+    "tags": [
+      "India",
+      "IIT",
+      "SURGE",
+      "SPARK",
+      "Summer/Winter Research"
+    ],
+    "url": "https://surge.iitk.ac.in/",
+    "source": "Verified India Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-iiser-winter-summer",
+    "title": "IISER Kolkata, Pune & Mohali Summer/Winter Research Programs",
+    "organization": "Indian Institutes of Science Education & Research (IISERs)",
+    "category": "internships",
+    "region": "India",
+    "location": "Kolkata, Pune, Mohali, Bhopal, TVM",
+    "deadline": "2027-03-25",
+    "deadlineLabel": "Mar–Apr (Summer) / Oct (Winter)",
+    "funding": "Stipend + Campus Hostel (Select Programs)",
+    "qualifications": "B.Sc / BS-MS / B.Tech / M.Sc students passionate about Physics, Math, Biology, Chemistry, Earth or Computational Sciences.",
+    "description": "Dedicated summer and winter research visiting student programs across IISER campuses giving early exposure to publishable fundamental & computational science.",
+    "applicationSteps": [
+      "Apply via official IISER Summer/Winter Visiting Student portals.",
+      "Include a crisp statement of purpose and faculty preference.",
+      "Confirm mentor availability before submitting final documents."
+    ],
+    "tags": [
+      "India",
+      "IISER",
+      "Science",
+      "Summer/Winter Research"
+    ],
+    "url": "https://www.iiserkol.ac.in/",
+    "source": "Verified India Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-meity-govt-internship",
+    "title": "MeitY Digital India Internship Scheme (IT & AI)",
+    "organization": "Ministry of Electronics & Information Technology (MeitY), India",
+    "category": "internships",
+    "region": "India",
+    "location": "New Delhi / Hybrid",
+    "deadline": "2027-04-30",
+    "deadlineLabel": "Summer (May) & Winter (Dec) Cycles",
+    "funding": "₹10,000/month Stipend + Govt Certificate",
+    "qualifications": "Indian students pursuing B.E./B.Tech, M.Sc (CS/IT), MCA, or LLB with ≥60% marks.",
+    "description": "Paid central government internship working on Digital Public Infrastructure, AI governance, Cybersecurity, Cloud, and e-Governance initiatives.",
+    "applicationSteps": [
+      "Apply online via meity.gov.in Digital India Internship portal.",
+      "Select domain (AI, Cyber Law, Software, Hardware, Quantum, etc.).",
+      "Upload recommendation letter from your institute and academic marksheets."
+    ],
+    "tags": [
+      "India",
+      "Govt Internship",
+      "Paid",
+      "AI",
+      "Cybersecurity"
+    ],
+    "url": "https://www.meity.gov.in/digital-india-internship-scheme",
+    "source": "Verified India Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-asia-gks-korea",
+    "title": "Global Korea Scholarship (GKS / KGSP — South Korea)",
+    "organization": "NIIED, Government of South Korea",
+    "category": "scholarships",
+    "region": "Asia",
+    "location": "South Korea (KAIST, SNU, POSTECH, Yonsei, Korea Univ.)",
+    "deadline": "2027-02-28",
+    "deadlineLabel": "Feb–Mar (Graduate Track)",
+    "funding": "Full Tuition + KRW 1,000,000+/month + Flights + Korean Year",
+    "qualifications": "Non-Korean citizens with strong GPA (≥80% or top 20%), Bachelor’s degree for Master’s/PhD track.",
+    "description": "Fully funded South Korean government scholarship covering full tuition, living allowance, medical insurance, flights, and 1-year Korean language training.",
+    "applicationSteps": [
+      "Choose either Embassy Track (up to 3 universities) or University Track.",
+      "Prepare Personal Statement, Study Plan, transcripts, apostilled certificates & 2 LORs.",
+      "Submit before the late-February / March closing date."
+    ],
+    "tags": [
+      "Asia",
+      "South Korea",
+      "GKS",
+      "Fully Funded",
+      "MS/PhD"
+    ],
+    "url": "https://www.studyinkorea.go.kr/",
+    "source": "Verified Asia Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-asia-mbzuai",
+    "title": "MBZUAI Fully Funded MS/PhD in AI & ML (UAE)",
+    "organization": "Mohamed bin Zayed University of Artificial Intelligence",
+    "category": "higher-studies",
+    "region": "Asia",
+    "location": "Abu Dhabi, United Arab Emirates (Asia)",
+    "deadline": "2027-01-15",
+    "deadlineLabel": "Jan 15, 2027 (Priority)",
+    "funding": "100% Tuition Waiver + Generous Monthly Stipend + Housing",
+    "qualifications": "Bachelor’s degree in CS, Math, EE, or related STEM field with strong AI/ML fundamentals & English proficiency.",
+    "description": "World’s first dedicated graduate AI research university offering full scholarships across Machine Learning, Computer Vision, NLP, and Robotics.",
+    "applicationSteps": [
+      "Submit online application with SOP, CV, transcripts, and 2–3 LORs.",
+      "Take the online technical screening exam (Math, Python, ML).",
+      "Interview with faculty if shortlisted."
+    ],
+    "tags": [
+      "Asia",
+      "UAE",
+      "AI/ML",
+      "Fully Funded",
+      "MS/PhD"
+    ],
+    "url": "https://mbzuai.ac.ae/study/admission-process/",
+    "source": "Verified Asia Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-asia-tigp-taiwan",
+    "title": "Academia Sinica TIGP Summer Internship & PhD (Taiwan)",
+    "organization": "Academia Sinica — Taiwan International Graduate Program",
+    "category": "fellowships",
+    "region": "Asia",
+    "location": "Taipei, Taiwan",
+    "deadline": "2027-02-28",
+    "deadlineLabel": "Feb 28, 2027",
+    "funding": "NTD 30,000/month + Free Housing + Airfare Support",
+    "qualifications": "Undergraduate (senior) or Master’s students in CS, AI, Bioinformatics, Physics, Chemistry, or Earth Systems.",
+    "description": "Fully funded 2-month summer research internship and PhD fellowships at Taiwan’s premier national research academy.",
+    "applicationSteps": [
+      "Select up to 3 preferred labs on the TIGP-IIP portal.",
+      "Upload transcripts, CV, motivation letter, and 2 reference letters.",
+      "Applications close at the end of February each year."
+    ],
+    "tags": [
+      "Asia",
+      "Taiwan",
+      "Fully Funded",
+      "Fellowship",
+      "Summer Research"
+    ],
+    "url": "https://tigp.apps.sinica.edu.tw/",
+    "source": "Verified Asia Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-asia-csc-china",
+    "title": "CSC Chinese Government Scholarship & HKPFS (China / Hong Kong)",
+    "organization": "China Scholarship Council / RGC Hong Kong",
+    "category": "scholarships",
+    "region": "Asia",
+    "location": "Tsinghua, Peking, HKU, HKUST, CUHK",
+    "deadline": "2027-01-31",
+    "deadlineLabel": "Dec–Feb (Annual Cycle)",
+    "funding": "Full Tuition + Housing + Stipend (HKPFS ~HK$28,000/mo)",
+    "qualifications": "Strong undergraduate/master’s record; English-taught STEM & CS programs widely available.",
+    "description": "Major Asian government fellowships supporting Master’s and PhD scholars at world-top universities across Hong Kong and Mainland China.",
+    "applicationSteps": [
+      "For Hong Kong (HKPFS), submit initial application to RGC by Dec 1, then to chosen universities.",
+      "For CSC, apply via CampusChina portal + target university admissions.",
+      "Include research plan, transcripts, language proof, and LORs."
+    ],
+    "tags": [
+      "Asia",
+      "Hong Kong",
+      "China",
+      "Fully Funded",
+      "PhD/MS"
+    ],
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "source": "Verified Asia Official Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:56:42.596Z"
+  },
+  {
+    "id": "seed-erasmus-mundus",
+    "title": "Erasmus Mundus Joint Master’s Scholarships (EMJM)",
+    "organization": "European Commission",
+    "category": "scholarships",
+    "region": "International",
+    "location": "Europe (Multi-Country Study)",
+    "deadline": "2027-01-31",
+    "deadlineLabel": "Jan 31, 2027",
+    "funding": "€1,400/month + Tuition Waiver + Relocation",
+    "qualifications": "Bachelor’s degree in relevant field (final-year students can apply). Open to all nationalities including India.",
+    "description": "Study across 2–3 European universities in AI, Data Science, Cybersecurity, Robotics, Sustainability, or Humanities with a full European Union scholarship.",
+    "applicationSteps": [
+      "Browse the Erasmus Mundus Catalogue and pick up to 3 joint programs.",
+      "Upload motivation letter, academic transcripts, CV, passport, and language proof.",
+      "Track consortium-specific deadlines (most fall between Dec and Feb)."
+    ],
+    "tags": [
+      "Europe",
+      "AI/CS",
+      "Fully Funded",
+      "Master’s",
+      "Multi-Country"
+    ],
+    "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-inspire-she",
+    "title": "INSPIRE Scholarship for Higher Education (SHE)",
+    "organization": "Department of Science & Technology (DST), Govt. of India",
+    "category": "scholarships",
+    "region": "India",
+    "location": "Pan India",
+    "deadline": "2027-10-31",
+    "deadlineLabel": "Oct 31, 2027 (Annual)",
+    "funding": "₹80,000/year (₹60k Scholarship + ₹20k Summer Mentorship)",
+    "qualifications": "Top 1% in Class XII board exams OR JEE/NEET top 10,000 rank pursuing B.Sc./BS/Integrated M.Sc. in Basic & Natural Sciences.",
+    "description": "National scholarship by DST India encouraging meritorious youth to pursue careers in Physics, Chemistry, Mathematics, Biology, and Earth Sciences.",
+    "applicationSteps": [
+      "Register on the DST INSPIRE online portal (online-inspire.gov.in).",
+      "Upload Class X & XII marksheets, endorsement form from university/college, and bank details.",
+      "Maintain required academic performance annually for renewal."
+    ],
+    "tags": [
+      "India",
+      "DST",
+      "Undergraduate",
+      "Science",
+      "Govt Scholarship"
+    ],
+    "url": "https://www.online-inspire.gov.in/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-gates-cambridge",
+    "title": "Gates Cambridge International Scholarship",
+    "organization": "University of Cambridge & Gates Foundation",
+    "category": "scholarships",
+    "region": "International",
+    "location": "Cambridge, United Kingdom",
+    "deadline": "2027-01-07",
+    "deadlineLabel": "Jan 07, 2027",
+    "funding": "Full Cost of Study + £21,000+/yr Maintenance + Flights",
+    "qualifications": "Outstanding intellectual ability, leadership potential, and commitment to improving lives. Non-UK citizens applying for postgraduate study at Cambridge.",
+    "description": "One of the world’s most prestigious full scholarships covering full tuition, stipend, visa costs, and academic development funding at the University of Cambridge.",
+    "applicationSteps": [
+      "Submit your graduate admission application to the University of Cambridge.",
+      "Complete the Gates Cambridge section including a 500-word Gates Statement.",
+      "Provide a dedicated Gates Cambridge reference letter."
+    ],
+    "tags": [
+      "UK",
+      "Cambridge",
+      "Fully Funded",
+      "PhD",
+      "Master’s"
+    ],
+    "url": "https://www.gatescambridge.org/apply/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-google-phd-fellowship",
+    "title": "Google PhD Fellowship (India & Global)",
+    "organization": "Google Research",
+    "category": "fellowships",
+    "region": "International",
+    "location": "India / Global Partner Universities",
+    "deadline": "2027-05-08",
+    "deadlineLabel": "May 08, 2027",
+    "funding": "$50,000 USD (India) / Full Tuition + Stipend + Google Mentor",
+    "qualifications": "Full-time PhD students enrolled at eligible universities researching AI, ML, Systems, Algorithms, HCI, Security, or Quantum Computing.",
+    "description": "Recognizes outstanding graduate students conducting exceptional and innovative research in computer science and related fields, paired directly with a Google Research mentor.",
+    "applicationSteps": [
+      "Confirm university nomination process (Google accepts university-nominated candidates).",
+      "Prepare research proposal (max 5–6 pages), CV, transcripts, and 3 recommendation letters.",
+      "Submit before your university internal & global deadline."
+    ],
+    "tags": [
+      "AI/ML",
+      "CS",
+      "PhD",
+      "Google",
+      "Global"
+    ],
+    "url": "https://research.google/programs-and-events/phd-fellowship/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-csir-jrf",
+    "title": "CSIR–UGC JRF / SRF Research Fellowship",
+    "organization": "Council of Scientific & Industrial Research (CSIR), India",
+    "category": "fellowships",
+    "region": "India",
+    "location": "CSIR Labs & Indian Universities",
+    "deadline": "2027-04-15",
+    "deadlineLabel": "Apr 15, 2027 (Bi-annual)",
+    "funding": "₹37,000/month (JRF) → ₹42,000/month (SRF) + HRA",
+    "qualifications": "M.Sc / Integrated BS-MS / B.Tech in Life, Chemical, Physical, Mathematical, or Earth Sciences; qualify CSIR-NET exam.",
+    "description": "Premier national fellowship for doctoral research and lectureship eligibility across Indian universities and CSIR national laboratories.",
+    "applicationSteps": [
+      "Apply via NTA CSIR-UGC NET portal during notification window.",
+      "Select JRF & Assistant Professor option.",
+      "Download admit card, appear for CBT exam, and join an accredited PhD lab."
+    ],
+    "tags": [
+      "India",
+      "CSIR",
+      "JRF",
+      "PhD",
+      "Science"
+    ],
+    "url": "https://csirnet.nta.ac.in/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-iisc-summer",
+    "title": "IISc Bangalore Undergraduate & Summer Research Internships",
+    "organization": "Indian Institute of Science (IISc)",
+    "category": "internships",
+    "region": "India",
+    "location": "Bengaluru, India",
+    "deadline": "2027-03-10",
+    "deadlineLabel": "Mar 10, 2027",
+    "funding": "Stipend (varies by lab/program, ₹5k–₹15k/month)",
+    "qualifications": "B.Tech / B.E. / B.Sc / M.Sc students with strong fundamentals in target department (CS, EE, Physics, Bio, Materials).",
+    "description": "Hands-on research internship opportunities across IISc departments (CSA, EECS, RBCCPS, Physics, Bioengineering) via official programs and faculty outreach.",
+    "applicationSteps": [
+      "Check official department internship portals (e.g., CSA, CDS, EECS).",
+      "For direct lab internships, send a concise email with CV & project summary to faculty.",
+      "Mention exact availability dates (8–12 weeks summer or semester-long)."
+    ],
+    "tags": [
+      "India",
+      "IISc",
+      "Research",
+      "B.Tech/M.Sc",
+      "Bengaluru"
+    ],
+    "url": "https://iisc.ac.in/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-epfl-summer",
+    "title": "EPFL Summer@EPFL Research Fellowship",
+    "organization": "École Polytechnique Fédérale de Lausanne (EPFL)",
+    "category": "internships",
+    "region": "International",
+    "location": "Lausanne, Switzerland",
+    "deadline": "2027-01-31",
+    "deadlineLabel": "Jan 31, 2027",
+    "funding": "CHF 1,800/month + Travel Refund",
+    "qualifications": "B.Sc./B.Tech (2nd yr+) or Master’s students in CS, EE, Robotics, Data Science, or Life Sciences.",
+    "description": "Two-month paid summer research immersion in world-leading AI, robotics, systems, and life-science labs at EPFL Switzerland.",
+    "applicationSteps": [
+      "Select up to 3 preferred EPFL laboratories from the Summer@EPFL portal.",
+      "Upload CV, official transcripts, and a strong Statement of Purpose.",
+      "Submit before the late-January deadline."
+    ],
+    "tags": [
+      "Switzerland",
+      "EPFL",
+      "AI/CS",
+      "Paid",
+      "Summer"
+    ],
+    "url": "https://summer.epfl.ch/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-iit-bombay-srip",
+    "title": "IIT Bombay & IIT Madras Summer Research Fellowships",
+    "organization": "IIT Bombay / IIT Madras",
+    "category": "internships",
+    "region": "India",
+    "location": "Mumbai & Chennai, India",
+    "deadline": "2027-02-28",
+    "deadlineLabel": "Feb 28, 2027",
+    "funding": "₹6,000–₹15,000/month Stipend + Hostel Option",
+    "qualifications": "Non-IIT students in 3rd year B.Tech/BE or 1st year M.Sc/ME/M.Tech with strong academic standing.",
+    "description": "Flagship IIT summer research programs offering mentorship from faculty, lab access, research paper co-authorship potential, and certificates.",
+    "applicationSteps": [
+      "Visit IIT Madras SFP / IIT Bombay Internship Portal.",
+      "Upload BONAFIDE certificate, transcripts, and brief research proposal.",
+      "Check department-specific shortlisting announcements in March–April."
+    ],
+    "tags": [
+      "India",
+      "IIT",
+      "Summer Internship",
+      "Engineering",
+      "Science"
+    ],
+    "url": "https://sfp.iitm.ac.in/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-google-swe-careers",
+    "title": "Software Engineer & Research Intern/New Grad Roles",
+    "organization": "Google Careers (India & Global)",
+    "category": "jobs",
+    "region": "India",
+    "location": "Bengaluru, Hyderabad, Pune & Global",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling Admissions",
+    "funding": "Competitive Salary + Equity + Benefits",
+    "qualifications": "B.Tech/M.Tech/PhD in CS or equivalent; strong DSA, systems design, Python/C++/Java/Go experience.",
+    "description": "Full-time Software Engineering, AI/ML Research, Cloud, and STEP/SWE Internship openings across Google’s Indian and international engineering hubs.",
+    "applicationSteps": [
+      "Tailor a 1-page resume highlighting quantified engineering impact.",
+      "Apply directly on Google Careers portal for matching role & location.",
+      "Prepare DSA, system design, and behavioral (Googleyness) interviews."
+    ],
+    "tags": [
+      "Tech Job",
+      "India",
+      "Global",
+      "Software",
+      "AI/ML"
+    ],
+    "url": "https://careers.google.com/jobs/results/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-microsoft-research-india",
+    "title": "Microsoft Research India — Research Fellow & SWE",
+    "organization": "Microsoft Research & IDC",
+    "category": "jobs",
+    "region": "India",
+    "location": "Bengaluru, Hyderabad, Noida",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling / Annual Cohorts",
+    "funding": "Top-Tier Compensation + Research Publication Support",
+    "qualifications": "Graduates (B.Tech/BS/M.Tech/M.Sc) in CS/EE/Math passionate about AI, Systems, Security, or HCI.",
+    "description": "1–2 year paid Research Fellow program bridging undergrad to top global PhDs, alongside Software Engineer roles at Microsoft IDC.",
+    "applicationSteps": [
+      "Submit CV, GitHub/Google Scholar links, transcripts, and SOP via MSR portal.",
+      "Highlight independent research, open-source contributions, or strong coding projects.",
+      "Complete technical screening and research discussion rounds."
+    ],
+    "tags": [
+      "India",
+      "Microsoft",
+      "Research Fellow",
+      "SWE",
+      "AI"
+    ],
+    "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-india/opportunities/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-eth-zurich-masters",
+    "title": "ETH Zurich Master’s Programs & ESOP Scholarship",
+    "organization": "ETH Zurich (Swiss Federal Institute of Technology)",
+    "category": "higher-studies",
+    "region": "International",
+    "location": "Zurich, Switzerland",
+    "deadline": "2026-12-15",
+    "deadlineLabel": "Annual (Nov–Dec Cycle)",
+    "funding": "CHF 12,000/semester ESOP + Tuition Waiver Option",
+    "qualifications": "Top 10% Bachelor’s degree in relevant field, strong research motivation, English/German proficiency.",
+    "description": "World top-10 university for CS, AI, Robotics, Physics, and Engineering with affordable tuition and the prestigious Excellence Scholarship (ESOP).",
+    "applicationSteps": [
+      "Review department prerequisites on ethz.ch Master’s admissions portal.",
+      "Prepare transcripts, CV, motivation letter, GRE (if required), and 2 LORs.",
+      "Submit a pre-proposal for your Master’s thesis if applying for ESOP."
+    ],
+    "tags": [
+      "Switzerland",
+      "Higher Studies",
+      "MS",
+      "Top-10 University"
+    ],
+    "url": "https://ethz.ch/en/studies/master/application.html",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-iit-gate-mtech",
+    "title": "COAP — IIT M.Tech / MS (Research) Admissions Portal",
+    "organization": "Indian Institutes of Technology (IITs) & IISc",
+    "category": "higher-studies",
+    "region": "India",
+    "location": "All IITs & IISc Bengaluru",
+    "deadline": "2027-04-30",
+    "deadlineLabel": "Mar–May 2027",
+    "funding": "₹12,400/month GATE Stipend + TA/RA Assistantships",
+    "qualifications": "B.Tech/B.E./M.Sc with valid GATE score (or IIT B.Tech CGPA ≥ 8.0 for direct track).",
+    "description": "Common Offer Acceptance Portal for postgraduate M.Tech and MS-by-Research admissions across premier Indian Institutes of Technology and IISc.",
+    "applicationSteps": [
+      "Register on the COAP portal after GATE results are declared.",
+      "Apply individually to each desired IIT/IISc department.",
+      "Use COAP rounds to accept, retain & wait, or reject offers."
+    ],
+    "tags": [
+      "India",
+      "M.Tech",
+      "MS Research",
+      "IIT/IISc",
+      "GATE"
+    ],
+    "url": "https://coap.iitk.ac.in/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-gate-2027",
+    "title": "GATE 2027 — Graduate Aptitude Test in Engineering",
+    "organization": "IITs / IISc (National Coordination Board)",
+    "category": "exams",
+    "region": "India",
+    "location": "Pan India (CBT Centers)",
+    "deadline": "2026-10-05",
+    "deadlineLabel": "Annual (Aug–Oct Registration)",
+    "funding": "Unlocks M.Tech/PhD Stipends & PSU Jobs",
+    "qualifications": "3rd year or completed Bachelor’s degree in Engineering, Technology, Science, or Architecture.",
+    "description": "National benchmark exam for M.Tech/PhD admissions at IISc/IITs/NITs, PSU recruitment (ISRO, BARC, IOCL, NTPC), and select international universities.",
+    "applicationSteps": [
+      "Register on the official GOAPS portal when opened in late August.",
+      "Select primary paper (and optional second paper) from allowed combinations.",
+      "Download admit card in January and appear for February CBT exams."
+    ],
+    "tags": [
+      "Exam",
+      "India",
+      "M.Tech",
+      "PhD",
+      "PSU"
+    ],
+    "url": "https://gate2026.iitg.ac.in/",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "seed-gre-toefl",
+    "title": "GRE General & TOEFL iBT — Global Grad School Tests",
+    "organization": "ETS (Educational Testing Service)",
+    "category": "exams",
+    "region": "International",
+    "location": "Worldwide Test Centers & At-Home",
+    "deadline": "Rolling",
+    "deadlineLabel": "Year-Round Dates Available",
+    "funding": "Fee Reduction Vouchers Available for Eligible Students",
+    "qualifications": "Open to all prospective Master’s, MBA, PhD, and fellowship applicants.",
+    "description": "Standardized graduate admissions and English proficiency exams accepted by thousands of universities across the USA, Canada, Europe, UK, and Asia.",
+    "applicationSteps": [
+      "Create an ETS account and book a test slot 4–6 weeks before university deadlines.",
+      "Use official ETS PowerPrep practice tests for baseline scoring.",
+      "Send score reports electronically using institutional codes."
+    ],
+    "tags": [
+      "Exam",
+      "International",
+      "MS/PhD",
+      "USA/EU"
+    ],
+    "url": "https://www.ets.org/gre.html",
+    "source": "Verified Curated Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T11:49:11.273Z"
+  },
+  {
+    "id": "arb-e23e5295bbf8",
+    "title": "Senior Site Reliability Engineer (SRE) m/f/x",
+    "organization": "Makersite GmbH",
+    "category": "jobs",
+    "region": "International",
+    "location": "Berlin",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Internet and software, bachelor's degree. Check listing for exact visa/degree details.",
+    "description": "Location: Germany/Berlin/Stuttgart (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supp",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Internet and software",
+      "bachelor's degree"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/senior-site-reliability-engineer-sre-berlin-267781",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T10:20:09.000Z"
+  },
+  {
+    "id": "arb-ea96bfbde129",
+    "title": "Social Media Manager & Videograf (m/w/d) - Vollzeit",
+    "organization": "EKIN IMMOBILIEN",
+    "category": "jobs",
+    "region": "International",
+    "location": "Schwerte",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Social Media Manager. Check listing for exact visa/degree details.",
+    "description": "Content Creation | Online-Marketing | Webdesign | Personal BrandingStandort: Schwerte | Ekin ImmobilienÜber unsEkin Immobilien ist ein wachsendes Immobilienunternehmen mit Sitz in Schwerte. Wir sind in der Immobilienvermittlung, Immobilienverwaltung und Bestandsentwicklung im Großraum Dortmund tätig.Wir wollen unsere d",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Social Media Manager"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/ekin-immobilien/social-media-manager-videograf-vollzeit-schwerte-471694",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T10:00:43.000Z"
+  },
+  {
+    "id": "arb-94385fad36ba",
+    "title": "(Senior) Consultant* – Securities & Custody Operations",
+    "organization": "capco",
+    "category": "jobs",
+    "region": "International",
+    "location": "Europe",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Business Consulting. Check listing for exact visa/degree details.",
+    "description": "<div id=\"ScreenPanelContainer22Content\" class=\"cc-content\"> <div id=\"ScreenPanelContainer22Content\" class=\"cc-content\"> <div id=\"ScreenPanelContainer22Content\" class=\"cc-content\"> <p><strong>Standort: Frankfurt / München (Hybrid) | Practice Area: Capital Markets | Anstellungsart: Unbefristet</strong></p> <p><strong>Ges",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Business Consulting"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-securities-custody-operations-30417",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:55:14.000Z"
+  },
+  {
+    "id": "arb-3cd15e653aae",
+    "title": "(Senior) Consultant* – Securities & Custody Operations",
+    "organization": "capco",
+    "category": "jobs",
+    "region": "International",
+    "location": "Europe",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Business Consulting. Check listing for exact visa/degree details.",
+    "description": "<div id=\"ScreenPanelContainer22Content\" class=\"cc-content\"> <p>&nbsp;</p> <p><strong>Standort: Frankfurt / München (Hybrid) | Practice Area: Capital Markets | Anstellungsart: Unbefristet</strong></p> <p><strong>Gestalte die Zukunft von Securities &amp; Custody Operations im Finanzdienstleistungssektor.</strong></p> <p>",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Business Consulting"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-securities-custody-operations-200768",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:55:14.000Z"
+  },
+  {
+    "id": "arb-41da2da83b3e",
+    "title": "Senior Site Reliability Engineer (SRE) m/f/x",
+    "organization": "Makersite GmbH",
+    "category": "jobs",
+    "region": "International",
+    "location": "Remote job",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Remote · Competitive Salary",
+    "qualifications": "Tags: Technology, Remote. Check listing for exact visa/degree details.",
+    "description": "Location: Germany/Berlin/Stuttgart (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supp",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Technology",
+      "Remote"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-site-reliability-engineer-sre-berlin-368399",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:51:52.000Z"
+  },
+  {
+    "id": "arb-98d7096ce98a",
+    "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+    "organization": "Makersite GmbH",
+    "category": "jobs",
+    "region": "International",
+    "location": "Remote job",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Remote · Competitive Salary",
+    "qualifications": "Tags: Technology, Remote. Check listing for exact visa/degree details.",
+    "description": "Senior Data Scientist - Research (m/f/x) Location: EU(Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Technology",
+      "Remote"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-474828",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:51:52.000Z"
+  },
+  {
+    "id": "arb-4b1077ce8d09",
+    "title": "Werkstudent (m/w/d) - Human Resources",
+    "organization": "Gusti Leder GmbH",
+    "category": "jobs",
+    "region": "International",
+    "location": "Rostock, Mecklenburg-Vorpommern, Deutschland",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Personalabteilung. Check listing for exact visa/degree details.",
+    "description": "Gestalte die Zukunft der Lederindustrie mit uns bei Gusti Leder 🌿✨Werde Teil von Gusti Leder und präge mit uns die Zukunft der Lederbranche.Bei uns steht jedes Produkt für mehr als Design – es steht für Transparenz, nachhaltiges Denken und echte Werte.Wir bieten Dir eine Chance, Teil einer Bewegung zu sein, die darauf",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Personalabteilung"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-human-resources-rostock-206876",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:51:52.000Z"
+  },
+  {
+    "id": "arb-1c97ddc9daf7",
+    "title": "Senior Cloud Developer (m/w/d)",
+    "organization": "virtual7 GmbH",
+    "category": "jobs",
+    "region": "International",
+    "location": "Bonn, Nordrhein-Westfalen, Deutschland",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Customer Cluster Defense & Public Security. Check listing for exact visa/degree details.",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Cloud D",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Customer Cluster Defense & P"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-265738",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:51:50.000Z"
+  },
+  {
+    "id": "arb-11cb2995e2b7",
+    "title": "Senior Network Engineer (m/w/d)",
+    "organization": "virtual7 GmbH",
+    "category": "exams",
+    "region": "International",
+    "location": "Homeoffice",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Remote · Competitive Salary",
+    "qualifications": "Tags: Customer Cluster Defense & Public Security, Remote. Check listing for exact visa/degree details.",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Network",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Customer Cluster Defense & P",
+      "Remote"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-395545",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:51:50.000Z"
+  },
+  {
+    "id": "arb-88dba1938564",
+    "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+    "organization": "virtual7 GmbH",
+    "category": "jobs",
+    "region": "International",
+    "location": "Homeoffice",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Remote · Competitive Salary",
+    "qualifications": "Tags: Customer Cluster Defense & Public Security, Remote. Check listing for exact visa/degree details.",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud Platfor",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Customer Cluster Defense & P",
+      "Remote"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-23235",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:51:50.000Z"
+  },
+  {
+    "id": "arb-006617edbc47",
+    "title": "Senior Cloud Software Engineer (m/w/d)",
+    "organization": "virtual7 GmbH",
+    "category": "jobs",
+    "region": "International",
+    "location": "Homeoffice",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Remote · Competitive Salary",
+    "qualifications": "Tags: Customer Cluster Defense & Public Security, Remote. Check listing for exact visa/degree details.",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Cloud S",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Customer Cluster Defense & P",
+      "Remote"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-122405",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:51:50.000Z"
+  },
+  {
+    "id": "arb-d511ba2585cf",
+    "title": "Senior Sales Development Representative (m/f/x) - German Speaking",
+    "organization": "DemoUp Cliplister",
+    "category": "jobs",
+    "region": "International",
+    "location": "Berlin, Berlin, Germany",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Sales. Check listing for exact visa/degree details.",
+    "description": "At DemoUp Cliplister, we’re not just about content creation; we’re revolutionizing how over 3,000 brands and retailers like MediaMarkt, Otto, Fnac, Microsoft, Logitech, and Bosch bring their products to life with innovative solutions like video, augmented reality, and user-generated content. Our unique approach combine",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Sales"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/demoup-cliplister/senior-sales-development-representative-german-speaking-berlin-200481",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:51:46.000Z"
+  },
+  {
+    "id": "arb-5b23c2884bc6",
+    "title": "Staff Platform Engineer, Agentic Engineering",
+    "organization": "N8N",
+    "category": "jobs",
+    "region": "International",
+    "location": "Germany",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Engineering. Check listing for exact visa/degree details.",
+    "description": "The AI orchestration of your wildest imagination.n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approve",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Engineering"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/n8n/staff-platform-engineer-agentic-engineering-germany-262082",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:40:13.000Z"
+  },
+  {
+    "id": "arb-84306167c860",
+    "title": "Senior Engineering Manager",
+    "organization": "Vestiairecollective",
+    "category": "jobs",
+    "region": "International",
+    "location": "Berlin",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Engineering. Check listing for exact visa/degree details.",
+    "description": "Vestiaire Collective is the leading global online marketplace for desirable pre-loved fashion. Our mission is to transform the fashion industry for a more sustainable future by empowering our community to promote the circular fashion movement. Vestiaire was founded in 2009 and is headquartered in Paris with offices in ",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Engineering"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/vestiairecollective/senior-engineering-manager-berlin-473777",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:27:13.000Z"
+  },
+  {
+    "id": "arb-9afbcbe4beab",
+    "title": "Customer Success Manager – Cybersecurity",
+    "organization": "Jobgether",
+    "category": "jobs",
+    "region": "International",
+    "location": "Germany",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: Support. Check listing for exact visa/degree details.",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Customer Success Manager – Cybersecurity based in Germany. Join an experienced Customer Success team helping organizations strengthen their cybersecurity and achieve lasting value from advan",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Support"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/jobgether/customer-success-manager-cybersecurity-germany-15797",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:27:12.000Z"
+  },
+  {
+    "id": "arb-444ffe4aaf13",
+    "title": "Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit",
+    "organization": "Jobgether",
+    "category": "jobs",
+    "region": "International",
+    "location": "Germany",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Tags: IT. Check listing for exact visa/degree details.",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit based in Germany. Join a data and technology consulting environment focused on building modern, scalable, and AI-ready ",
+    "applicationSteps": [
+      "Review role description, location, and visa sponsorship availability.",
+      "Submit CV and tailored cover note on the employer portal."
+    ],
+    "tags": [
+      "Live Scraped",
+      "IT"
+    ],
+    "url": "https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833",
+    "source": "Arbeitnow Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-31T09:27:11.000Z"
+  },
+  {
+    "id": "rem-5ac2d5456422",
+    "title": "Relentlessly Curious Payments Operations Specialist",
+    "organization": "YNAB",
+    "category": "jobs",
+    "region": "International",
+    "location": "USA",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "$75k - $95k",
+    "qualifications": "Role: full_time · Category: Finance · Check posting for exact experience & stack requirements.",
+    "description": "About Us We’re YNAB (“why-nab”), a fintech company with a mission: to help people get good at money so they never worry about money again. For over 20 years, YNAB has been changing lives—and people can’t stop telling their friends about it. Think: debt paid off, marriages strengthened, goals achieved, stress erased, an",
+    "applicationSteps": [
+      "Open the official job link and review the required tech stack.",
+      "Submit your tailored resume, portfolio/GitHub, and brief note.",
+      "Apply early as remote roles often close quickly once shortlisted."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Remote",
+      "Finance",
+      "Job"
+    ],
+    "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+    "source": "Remotive Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-17T08:53:56"
+  },
+  {
+    "id": "rem-7713dbb68e4d",
+    "title": "Tech Lead Full-Stack Rails Engineer",
+    "organization": "Mitre Media",
+    "category": "jobs",
+    "region": "International",
+    "location": "USA, Canada, USA timezones",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "$170k - $200k",
+    "qualifications": "Role: full_time · Category: Software Development · Check posting for exact experience & stack requirements.",
+    "description": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial adviso",
+    "applicationSteps": [
+      "Open the official job link and review the required tech stack.",
+      "Submit your tailored resume, portfolio/GitHub, and brief note.",
+      "Apply early as remote roles often close quickly once shortlisted."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Remote",
+      "Software Development",
+      "Job"
+    ],
+    "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+    "source": "Remotive Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-14T20:34:41"
+  },
+  {
+    "id": "rem-45f95980f5c0",
+    "title": "Remote Office Assistant",
+    "organization": "Coalition Technologies",
+    "category": "jobs",
+    "region": "International",
+    "location": "Worldwide",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "$35,3k- $52k",
+    "qualifications": "Role: full_time · Category: Marketing · Check posting for exact experience & stack requirements.",
+    "description": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, discretion, attention to detail, and a willi",
+    "applicationSteps": [
+      "Open the official job link and review the required tech stack.",
+      "Submit your tailored resume, portfolio/GitHub, and brief note.",
+      "Apply early as remote roles often close quickly once shortlisted."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Remote",
+      "Marketing",
+      "Job"
+    ],
+    "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+    "source": "Remotive Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-11T20:18:13"
+  },
+  {
+    "id": "rem-7634e19360aa",
+    "title": "Customer Service Representative",
+    "organization": "ShyftOff",
+    "category": "jobs",
+    "region": "International",
+    "location": "USA",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "$14 - $20/hour",
+    "qualifications": "Role: contract · Category: Customer Service · Check posting for exact experience & stack requirements.",
+    "description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff! Tired of traditional jobs that expect you to build your life around a fixed schedule? At ShyftOff, we believe work should fit into your life, not the other way around! We're changing the way customer service works by connecting independent profes",
+    "applicationSteps": [
+      "Open the official job link and review the required tech stack.",
+      "Submit your tailored resume, portfolio/GitHub, and brief note.",
+      "Apply early as remote roles often close quickly once shortlisted."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Remote",
+      "Customer Service",
+      "Job"
+    ],
+    "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+    "source": "Remotive Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-11T00:45:48"
+  },
+  {
+    "id": "rem-58c1a4b9fa14",
+    "title": "Inside Sales Contractor",
+    "organization": "Credit Wellness, LLC",
+    "category": "jobs",
+    "region": "International",
+    "location": "Worldwide",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "OTE $25k - $35k",
+    "qualifications": "Role: full_time · Category: Sales · Check posting for exact experience & stack requirements.",
+    "description": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive training and continuous sales coaching to help you meet your finan",
+    "applicationSteps": [
+      "Open the official job link and review the required tech stack.",
+      "Submit your tailored resume, portfolio/GitHub, and brief note.",
+      "Apply early as remote roles often close quickly once shortlisted."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Remote",
+      "Sales",
+      "Job"
+    ],
+    "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+    "source": "Remotive Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-08T21:48:02"
+  },
+  {
+    "id": "rem-d4d663a09e7b",
+    "title": "Tier III Service Desk Engineer",
+    "organization": "Unio Digital",
+    "category": "jobs",
+    "region": "International",
+    "location": "Worldwide",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "Competitive Compensation",
+    "qualifications": "Role: full_time · Category: Information Technology · Check posting for exact experience & stack requirements.",
+    "description": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technician with exceptional ",
+    "applicationSteps": [
+      "Open the official job link and review the required tech stack.",
+      "Submit your tailored resume, portfolio/GitHub, and brief note.",
+      "Apply early as remote roles often close quickly once shortlisted."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Remote",
+      "Information Technology",
+      "Job"
+    ],
+    "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+    "source": "Remotive Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-07T01:10:52"
+  },
+  {
+    "id": "rem-25d948d23edc",
+    "title": "US Remote Patient Care Advocate (Customer Service)",
+    "organization": "VXI Global Solutions",
+    "category": "jobs",
+    "region": "International",
+    "location": "USA",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "$25k - $35k",
+    "qualifications": "Role: full_time · Category: Customer Service · Check posting for exact experience & stack requirements.",
+    "description": "Job Title: Patient Care Advocate Job Location: RemoteAbout Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare providers, and pharmacies, we work to reduce the financial burden of medications, ensuring that patie",
+    "applicationSteps": [
+      "Open the official job link and review the required tech stack.",
+      "Submit your tailored resume, portfolio/GitHub, and brief note.",
+      "Apply early as remote roles often close quickly once shortlisted."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Remote",
+      "Customer Service",
+      "Job"
+    ],
+    "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+    "source": "Remotive Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-05T15:00:35"
+  },
+  {
+    "id": "rem-cd5a60e09f60",
+    "title": "Freelance Writer",
+    "organization": "IAPWE",
+    "category": "jobs",
+    "region": "International",
+    "location": "Worldwide",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "$50-$75 /hour",
+    "qualifications": "Role: freelance · Category: Writing · Check posting for exact experience & stack requirements.",
+    "description": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour). Some topics you may be asked to write about include the following (you can always turn down a topic if you do not",
+    "applicationSteps": [
+      "Open the official job link and review the required tech stack.",
+      "Submit your tailored resume, portfolio/GitHub, and brief note.",
+      "Apply early as remote roles often close quickly once shortlisted."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Remote",
+      "Writing",
+      "Job"
+    ],
+    "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+    "source": "Remotive Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-04T16:53:08"
+  },
+  {
+    "id": "rem-82465836991a",
+    "title": "Freelance Copywriter",
+    "organization": "Coalition Technologies",
+    "category": "jobs",
+    "region": "International",
+    "location": "Worldwide",
+    "deadline": "Rolling",
+    "deadlineLabel": "Rolling (Live)",
+    "funding": "$20k -$35k",
+    "qualifications": "Role: freelance · Category: Writing · Check posting for exact experience & stack requirements.",
+    "description": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. The ideal candidate has excellent English writing skills, strong research ability, and experience writing content that follo",
+    "applicationSteps": [
+      "Open the official job link and review the required tech stack.",
+      "Submit your tailored resume, portfolio/GitHub, and brief note.",
+      "Apply early as remote roles often close quickly once shortlisted."
+    ],
+    "tags": [
+      "Live Scraped",
+      "Remote",
+      "Writing",
+      "Job"
+    ],
+    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+    "source": "Remotive Live Feed",
+    "verified": true,
+    "featured": false,
+    "createdAt": "2026-12-02T20:02:27"
+  }
+]

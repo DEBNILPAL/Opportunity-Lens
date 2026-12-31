@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <!-- Primary SEO -->
+  <title>Opportunity Lens — Daily Scholarships, Fellowships, Research Internships &amp; Jobs</title>
+  <meta name="description" content="Opportunity Lens delivers daily live updates on Indian &amp; international scholarships, fellowships, research internships, tech jobs, higher studies, and exams with Gemini AI summaries and instant push notifications. Built &amp; created by Debnil Pal." />
+  <meta name="keywords" content="scholarships India, international scholarships, fellowships, research internships, IIT IISc internships, tech jobs, higher studies abroad, GATE, CSIR NET, AI career assistant, Opportunity Lens, Debnil Pal" />
+  <meta name="author" content="Debnil Pal" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#222831" />
+  <link rel="canonical" href="http://localhost:3000/" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Opportunity Lens" />
+  <meta property="og:title" content="Opportunity Lens — Never Miss a Scholarship, Fellowship, Internship or Job" />
+  <meta property="og:description" content="Live web scraping + Gemini AI bullet-point summaries + personalized ranking + instant phone/PC push alerts. Built by Debnil Pal." />
+  <meta property="og:url" content="http://localhost:3000/" />
+  <meta property="og:image" content="/images/icon-512.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Opportunity Lens — AI-Powered Opportunity Tracker" />
+  <meta name="twitter:description" content="Daily scholarships, fellowships, research internships, tech jobs &amp; exams with instant notifications. Created by Debnil Pal." />
+  <meta name="twitter:image" content="/images/icon-512.png" />
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="shortcut icon" href="images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="images/icon-192.png" />
+
+  <!-- Stylesheets (Original Feane Design System + Opportunity Lens Layer) -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/custom-ol.css" rel="stylesheet" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Opportunity Lens",
+    "url": "http://localhost:3000/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web, Android, iOS, Windows, macOS",
+    "description": "Real-time tracker for scholarships, fellowships, research internships, tech jobs, higher studies, and exams with Gemini AI summaries and Web Push alerts.",
+    "author": {
+      "@type": "Person",
+      "name": "Debnil Pal"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <div class="hero_area">
+    <div class="bg-box" aria-hidden="true"></div>
+
+    <!-- Header Section -->
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container" aria-label="Main navigation">
+          <a class="navbar-brand" href="index.html">
+            <span>
+              <i class="fa fa-crosshairs brand-accent" aria-hidden="true"></i>
+              Opportunity <em class="brand-accent" style="font-style:normal;">Lens</em>
+            </span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item active">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#india-hub">India</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#asia-hub">Asia</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#opportunities">All Feeds</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#cold-mail">Cold Mail</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+            </ul>
+
+            <div class="ol-nav-actions">
+              <!-- Profile button -->
+              <button type="button" id="btnOpenProfile" class="ol-icon-btn" title="My Profile for AI Personalization" aria-label="My Profile">
+                <i class="fa fa-user" aria-hidden="true"></i>
+              </button>
+
+              <!-- Facebook/WhatsApp style Notification Bell -->
+              <div class="ol-notif-wrap">
+                <button type="button" id="notifBellBtn" class="ol-icon-btn" title="Notifications &amp; Push Alerts" aria-label="Notifications">
+                  <i class="fa fa-bell" aria-hidden="true"></i>
+                  <span id="notifUnreadBadge" class="ol-badge-count" style="display:none;">0</span>
+                </button>
+                <div id="notifDropdown" class="ol-notif-dropdown" role="menu" aria-label="Notification Center">
+                  <div class="ol-notif-header">
+                    <h6><i class="fa fa-bell mr-1" style="color:#ffbe33;"></i> Live Alerts</h6>
+                    <button type="button" id="btnMarkAllRead" class="btn btn-sm btn-link text-warning p-0" style="font-size:12px;">Mark all read</button>
+                  </div>
+                  <div class="ol-notif-controls">
+                    <button type="button" id="btnEnablePush" class="btn btn-sm btn-warning font-weight-bold">
+                      <i class="fa fa-mobile"></i> Enable Push
+                    </button>
+                    <button type="button" id="btnTestPush" class="btn btn-sm btn-outline-dark">
+                      <i class="fa fa-paper-plane"></i> Test Alert
+                    </button>
+                    <button type="button" id="btnToggleSound" class="btn btn-sm btn-outline-secondary" title="Toggle alert chime">
+                      <i class="fa fa-volume-up"></i>
+                    </button>
+                  </div>
+                  <div id="notifDropdownList" class="ol-notif-list">
+                    <div class="p-3 text-center text-muted small">Loading alerts...</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Install PWA App button -->
+              <button type="button" class="ol-install-btn" data-action="install-pwa">
+                <i class="fa fa-download" aria-hidden="true"></i> Install App
+              </button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- End Header Section -->
+
+    <!-- Hero Section -->
+    <section class="slider_section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <div class="detail-box">
+              <div class="ol-hero-pill">
+                <i class="fa fa-bolt" aria-hidden="true"></i>
+                <span id="aiStatusBadge">Gemini AI &amp; Live Web Scraper Ready</span>
+              </div>
+              <h1>Never Miss an Opportunity Again.</h1>
+              <p>
+                Daily updated scholarships, fellowships, Indian &amp; global research internships, company tech jobs, higher studies admissions, and competitive exams — powered by live scraping, Gemini AI bullet-point summaries, and instant phone &amp; PC push notifications.
+              </p>
+              <div class="btn-box">
+                <a href="#opportunities" class="btn1">
+                  Explore Opportunities
+                </a>
+                <a href="#scraper-hub" class="ol-btn-secondary">
+                  <i class="fa fa-refresh mr-1"></i> Live Scraper Hub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 mt-4 mt-lg-0">
+            <div class="ol-hero-card">
+              <h4 style="color:#ffbe33;font-family:'Dancing Script',cursive;font-size:1.9rem;margin-bottom:4px;">
+                Live Opportunity Pulse
+              </h4>
+              <p id="lastScrapeText" class="small mb-2" style="color:#d0d6df;">
+                Auto-scraping scheduled &amp; ready
+              </p>
+              <div class="ol-stat-grid">
+                <div class="ol-stat-tile">
+                  <div class="num" id="statTotalOpps">0</div>
+                  <div class="lbl">Total Tracked</div>
+                </div>
+                <div class="ol-stat-tile">
+                  <div class="num" id="statScholarships">0</div>
+                  <div class="lbl">Scholarships &amp; Fellowships</div>
+                </div>
+                <div class="ol-stat-tile">
+                  <div class="num" id="statInternships">0</div>
+                  <div class="lbl">Research Internships</div>
+                </div>
+                <div class="ol-stat-tile">
+                  <div class="num" id="statJobs">0</div>
+                  <div class="lbl">Tech Jobs</div>
+                </div>
+              </div>
+              <div class="mt-3 text-center">
+                <small style="color:#c8ced6;">
+                  Installable PWA on Android, iOS, Windows &amp; macOS · Built by <strong style="color:#ffbe33;">Debnil Pal</strong>
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Hero Section -->
+  </div>
+
+  <!-- Highlight Category Cards (Preserving Feane Offer Section Design) -->
+  <section class="offer_section layout_padding-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <div class="box">
+            <div class="img-box">
+              <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+            </div>
+            <div class="detail-box">
+              <h5>India &amp; Global</h5>
+              <h6><span>Scholarships</span> &amp; Fellowships</h6>
+              <p class="small mb-3" style="color:#d0d6df;">DAAD, Fulbright-Nehru, Erasmus Mundus, PMRF, INSPIRE, Gates Cambridge &amp; more.</p>
+              <a href="#opportunities" data-jump-cat="scholarships">
+                Browse Now <i class="fa fa-arrow-right ml-2" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="box">
+            <div class="img-box">
+              <i class="fa fa-flask" aria-hidden="true"></i>
+            </div>
+            <div class="detail-box">
+              <h5>Research &amp; Industry</h5>
+              <h6><span>Internships</span> &amp; Tech Jobs</h6>
+              <p class="small mb-3" style="color:#d0d6df;">IITs, IISc, CERN, MITACS, EPFL, plus live-scraped global remote software &amp; AI roles.</p>
+              <a href="#opportunities" data-jump-cat="internships">
+                View Listings <i class="fa fa-arrow-right ml-2" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Highlight Section -->
+
+  <!-- Main Opportunities Directory (Preserving Feane Food Section Layout & Cards) -->
+  <section class="food_section layout_padding-bottom" id="opportunities">
+    <div class="container">
+      <div class="heading_container heading_center">
+        <h2>Daily <span>Opportunities</span></h2>
+        <p class="text-muted">Filter by category, region, or keyword — click the <i class="fa fa-magic" style="color:#e69c00;"></i> button on any card for an AI bullet-point summary.</p>
+      </div>
+
+      <!-- Search + Region + AI Action Toolbar -->
+      <div class="ol-toolbar">
+        <div class="ol-search-wrap">
+          <i class="fa fa-search" aria-hidden="true"></i>
+          <input type="search" id="olSearchInput" placeholder="Search DAAD, IISc, AI, PhD, Remote, Python, GATE..." aria-label="Search opportunities" />
+        </div>
+        <select id="olRegionSelect" class="ol-region-select" aria-label="Filter by region">
+          <option value="all">All Regions</option>
+          <option value="India">India Only</option>
+          <option value="International">International / Remote</option>
+        </select>
+        <button type="button" id="btnAiMatch" class="ol-action-pill gold">
+          <i class="fa fa-magic" aria-hidden="true"></i> AI Sort for Me
+        </button>
+        <button type="button" id="btnLiveScrape" class="ol-action-pill dark">
+          <i class="fa fa-refresh" aria-hidden="true"></i> Live Scrape Now
+        </button>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <ul class="filters_menu" role="tablist" aria-label="Opportunity categories">
+        <li class="active" data-cat="all" role="tab">All <span class="f-count">(0)</span></li>
+        <li data-cat="scholarships" role="tab">Scholarships <span class="f-count">(0)</span></li>
+        <li data-cat="fellowships" role="tab">Fellowships <span class="f-count">(0)</span></li>
+        <li data-cat="internships" role="tab">Research Internships <span class="f-count">(0)</span></li>
+        <li data-cat="jobs" role="tab">Company Jobs <span class="f-count">(0)</span></li>
+        <li data-cat="higher-studies" role="tab">Higher Studies <span class="f-count">(0)</span></li>
+        <li data-cat="exams" role="tab">Exams &amp; Alerts <span class="f-count">(0)</span></li>
+        <li data-cat="saved" role="tab"><i class="fa fa-bookmark mr-1"></i>Saved <span class="f-count">(0)</span></li>
+      </ul>
+
+      <div class="d-flex justify-content-between align-items-center mb-1 px-1">
+        <small id="olResultCount" class="text-muted font-weight-bold">Loading opportunities...</small>
+        <small id="scrapeLiveStatus" class="text-muted"></small>
+      </div>
+
+      <!-- Dynamic Opportunities Grid -->
+      <div class="row" id="opportunitiesGrid">
+        <div class="col-12 text-center py-5">
+          <i class="fa fa-spinner fa-spin fa-2x" style="color:#ffbe33;"></i>
+          <p class="mt-2 text-muted">Fetching latest opportunities...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Opportunities Section -->
+
+  <!-- Dedicated Section: India Only Opportunities -->
+  <section class="ol-region-band" id="india-hub">
+    <div class="container">
+      <div class="heading_container heading_center">
+        <h2>India <span>Opportunities</span></h2>
+        <p class="text-muted">IITs, NITs, IISc, ISI, IISERs, PM Internship Scheme, Government Internships (NITI Aayog, MeitY, ISRO, DRDO), Summer/Winter Research, Fellowships &amp; Jobs.</p>
+      </div>
+      <ul class="ol-sub-pills" id="indiaSubPills" role="tablist" aria-label="India opportunity filters">
+        <li class="active" data-india-filter="all">All India</li>
+        <li data-india-filter="iit-nit">IITs &amp; NITs</li>
+        <li data-india-filter="iisc-isi-iiser">IISc, ISI &amp; IISERs</li>
+        <li data-india-filter="govt-pm">Govt &amp; PM Internship</li>
+        <li data-india-filter="summer-winter">Summer / Winter Research</li>
+        <li data-india-filter="jobs-exams">Jobs, Fellowships &amp; Exams</li>
+      </ul>
+      <div class="row" id="indiaGrid">
+        <div class="col-12 text-center py-4 text-muted">Loading India opportunities...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated Section: Asia Opportunities -->
+  <section class="ol-region-band asia-band" id="asia-hub">
+    <div class="container">
+      <div class="heading_container heading_center">
+        <h2>Asia <span>Opportunities</span></h2>
+        <p class="text-muted">Top funded scholarships, fellowships &amp; research internships across Singapore, Japan, South Korea, Hong Kong, China, Taiwan &amp; the Middle East.</p>
+      </div>
+      <ul class="ol-sub-pills" id="asiaSubPills" role="tablist" aria-label="Asia opportunity filters">
+        <li class="active" data-asia-filter="all">All Asia</li>
+        <li data-asia-filter="singapore">Singapore</li>
+        <li data-asia-filter="japan">Japan</li>
+        <li data-asia-filter="korea">South Korea</li>
+        <li data-asia-filter="china-hk-tw">HK / China / Taiwan</li>
+        <li data-asia-filter="middle-east">UAE / Saudi Arabia</li>
+      </ul>
+      <div class="row" id="asiaGrid">
+        <div class="col-12 text-center py-4 text-muted">Loading Asia opportunities...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated Section: Cold Mailing Directory (Professors & Companies Official Emails) -->
+  <section class="ol-region-band" id="cold-mail">
+    <div class="container">
+      <div class="heading_container heading_center">
+        <h2>Cold Mailing <span>Directory</span></h2>
+        <p class="text-muted">Search official institute &amp; company emails by name or sort by your interest (Web Development, Machine Learning, Systems, Robotics, etc.) and draft tailored cold emails with AI.</p>
+      </div>
+
+      <div class="ol-toolbar">
+        <div class="ol-search-wrap">
+          <i class="fa fa-search" aria-hidden="true"></i>
+          <input type="search" id="cmSearchInput" placeholder="Search IIT, IISc, ISI, NUS, Microsoft, Razorpay, ML, Web Dev..." aria-label="Search professors or companies" />
+        </div>
+        <select id="cmTypeSelect" class="ol-region-select" aria-label="Filter by contact type">
+          <option value="all">All (Profs &amp; Companies)</option>
+          <option value="professor">Professors / Labs</option>
+          <option value="company">Companies</option>
+        </select>
+        <select id="cmRegionSelect" class="ol-region-select" aria-label="Filter by region">
+          <option value="all">All Regions</option>
+          <option value="India">India</option>
+          <option value="Asia">Asia</option>
+          <option value="Global">Global</option>
+        </select>
+        <select id="cmInterestSelect" class="ol-region-select" aria-label="Sort by interest domain">
+          <option value="all">Sort by Interest (All)</option>
+          <option value="Machine Learning / AI">Machine Learning / AI</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Data Science / Statistics">Data Science / Statistics</option>
+          <option value="Systems / Cloud">Systems / Cloud</option>
+          <option value="Software Engineering">Software Engineering</option>
+          <option value="Cybersecurity">Cybersecurity</option>
+          <option value="Robotics / Hardware">Robotics / Hardware</option>
+          <option value="Quantum / Physics">Quantum / Physics</option>
+          <option value="Bioinformatics / Biotech">Bioinformatics / Biotech</option>
+        </select>
+        <button type="button" class="ol-action-pill dark" data-toggle="collapse" data-target="#addContactPanel">
+          <i class="fa fa-plus"></i> Add Contact
+        </button>
+      </div>
+
+      <!-- Optional Add Custom Contact Form (stored privately in localStorage) -->
+      <div class="collapse mt-3" id="addContactPanel">
+        <div class="ol-doc-card py-3 px-4" style="border-top-width:3px;">
+          <h6 class="font-weight-bold mb-2">Save Your Own Professor or Recruiter Contact (Private in Browser)</h6>
+          <form id="addCustomContactForm">
+            <div class="form-row">
+              <div class="form-group col-md-4 mb-2">
+                <input type="text" id="ccName" class="form-control form-control-sm" placeholder="Professor / Lab / HR Name" required />
+              </div>
+              <div class="form-group col-md-4 mb-2">
+                <input type="text" id="ccOrg" class="form-control form-control-sm" placeholder="Institute or Company (e.g. IIT Bombay)" required />
+              </div>
+              <div class="form-group col-md-4 mb-2">
+                <input type="email" id="ccEmail" class="form-control form-control-sm" placeholder="Official Email (e.g. prof@iitb.ac.in)" required />
+              </div>
+            </div>
+            <div class="form-row align-items-center">
+              <div class="form-group col-md-3 mb-2">
+                <select id="ccType" class="form-control form-control-sm">
+                  <option value="professor">Professor / Lab</option>
+                  <option value="company">Company</option>
+                </select>
+              </div>
+              <div class="form-group col-md-2 mb-2">
+                <select id="ccRegion" class="form-control form-control-sm">
+                  <option value="India">India</option>
+                  <option value="Asia">Asia</option>
+                  <option value="Global">Global</option>
+                </select>
+              </div>
+              <div class="form-group col-md-5 mb-2">
+                <input type="text" id="ccInterests" class="form-control form-control-sm" placeholder="Interests (e.g. Web Development, Machine Learning / AI)" />
+              </div>
+              <div class="form-group col-md-2 mb-2">
+                <button type="submit" class="btn btn-warning btn-sm btn-block font-weight-bold">Save</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center mt-3 px-1">
+        <small id="cmResultCount" class="text-muted font-weight-bold">Loading official directory...</small>
+        <small class="text-muted"><i class="fa fa-shield"></i> Verified official department &amp; recruiting portals only — click faculty links for individual professors.</small>
+      </div>
+
+      <div class="row" id="coldMailGrid">
+        <div class="col-12 text-center py-4 text-muted">Loading cold mailing directory...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Web Scraper & Gemini AI Digest Hub -->
+  <section class="ol-dark-band" id="scraper-hub">
+    <div class="container">
+      <div class="heading_container heading_center mb-4">
+        <h2 style="color:#fff;">Smart <span>Scraper</span> &amp; AI Control Center</h2>
+        <p style="color:#c8ced6;">Watch any university, scholarship, or careers webpage automatically and receive daily Gemini AI briefings.</p>
+      </div>
+
+      <div class="row">
+        <!-- Custom URL Web Scraper -->
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <div class="ol-panel">
+            <h4><i class="fa fa-globe mr-2"></i>Add Custom Website to Scrape</h4>
+            <p class="small mb-3" style="color:#c8ced6;">
+              Paste any official university fellowship page, scholarship portal, RSS feed, or company careers URL. Protected with SSRF validation.
+            </p>
+            <form id="customScrapeForm">
+              <div class="form-group">
+                <label for="customScrapeName" class="small">Source Name</label>
+                <input type="text" id="customScrapeName" class="form-control" placeholder="e.g. IIT Delhi Announcements" required />
+              </div>
+              <div class="form-group">
+                <label for="customScrapeUrl" class="small">Website or RSS URL</label>
+                <input type="url" id="customScrapeUrl" class="form-control" placeholder="https://example.edu/scholarships" required />
+              </div>
+              <div class="form-row">
+                <div class="form-group col-sm-6">
+                  <label for="customScrapeCategory" class="small">Category</label>
+                  <select id="customScrapeCategory" class="form-control">
+                    <option value="scholarships">Scholarships</option>
+                    <option value="fellowships">Fellowships</option>
+                    <option value="internships">Research Internships</option>
+                    <option value="jobs">Company Jobs</option>
+                    <option value="higher-studies">Higher Studies</option>
+                    <option value="exams">Exams &amp; Alerts</option>
+                  </select>
+                </div>
+                <div class="form-group col-sm-6">
+                  <label for="customScrapeRegion" class="small">Region</label>
+                  <select id="customScrapeRegion" class="form-control">
+                    <option value="India">India</option>
+                    <option value="International">International</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" id="btnCustomScrape" class="ol-action-pill gold">
+                <i class="fa fa-plus-circle"></i> Scrape &amp; Watch URL
+              </button>
+            </form>
+            <hr style="border-color:rgba(255,255,255,0.12);" />
+            <div class="small font-weight-bold mb-1" style="color:#ffbe33;">Watched Custom Sources:</div>
+            <div id="customSourcesList"></div>
+          </div>
+        </div>
+
+        <!-- Daily AI Digest -->
+        <div class="col-lg-6">
+          <div class="ol-panel d-flex flex-column">
+            <h4><i class="fa fa-magic mr-2"></i>Daily Gemini AI Digest</h4>
+            <p class="small mb-3" style="color:#c8ced6;">
+              Get a crisp personalized bullet-point briefing of urgent deadlines, top matches, and next steps based on your profile.
+            </p>
+            <div class="mb-3">
+              <button type="button" id="btnDailyDigest" class="ol-action-pill gold">
+                <i class="fa fa-newspaper-o"></i> Generate Today’s Digest
+              </button>
+              <button type="button" class="ol-action-pill outline ml-2" onclick="$('#profileModal').modal('show');">
+                <i class="fa fa-sliders"></i> Edit My Profile
+              </button>
+            </div>
+            <div id="aiDigestOutput" class="ol-ai-output flex-grow-1" style="min-height:190px;max-height:280px;overflow-y:auto;">
+              <p class="mb-0 text-muted">Click <strong>Generate Today’s Digest</strong> to summarize the top active scholarships, fellowships, internships, and jobs tailored for you.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section (Preserving Exact Feane Footer Design) -->
+  <footer class="footer_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 footer-col">
+          <div class="footer_contact">
+            <h4>Quick Sections</h4>
+            <div class="contact_link_box">
+              <a href="#opportunities" data-jump-cat="scholarships"><i class="fa fa-graduation-cap"></i><span>Scholarships</span></a>
+              <a href="#opportunities" data-jump-cat="fellowships"><i class="fa fa-flask"></i><span>Fellowships</span></a>
+              <a href="#opportunities" data-jump-cat="internships"><i class="fa fa-laptop"></i><span>Research Internships</span></a>
+              <a href="#opportunities" data-jump-cat="jobs"><i class="fa fa-briefcase"></i><span>Company Jobs</span></a>
+              <a href="#opportunities" data-jump-cat="higher-studies"><i class="fa fa-university"></i><span>Higher Studies &amp; Exams</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 footer-col">
+          <div class="footer_detail">
+            <a href="index.html" class="footer-logo">Opportunity Lens</a>
+            <p>
+              Real-time scholarship, fellowship, research internship, tech job &amp; exam tracker powered by live web scraping, Gemini AI summaries, and instant phone/PC notifications.
+            </p>
+            <div class="mt-3">
+              <a href="about.html" class="text-warning mr-3">About</a>
+              <a href="privacy.html" class="text-warning">Privacy Policy</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 footer-col">
+          <h4>Install &amp; Alerts</h4>
+          <p>Download Opportunity Lens directly to your phone or PC as an app and never miss a deadline.</p>
+          <button type="button" class="ol-install-btn mt-2" data-action="install-pwa">
+            <i class="fa fa-download"></i> Install App (PWA)
+          </button>
+          <p class="mt-3 small" style="color:#c8ced6;">
+            Built &amp; Created by<br />
+            <span class="ol-signature">Debnil Pal</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-info">
+        <p>
+          &copy; <span id="displayYear"></span> <strong>Opportunity Lens</strong>. All Rights Reserved.
+          &nbsp;|&nbsp; Built &amp; Created by <strong style="color:#ffbe33;">Debnil Pal</strong>
+          &nbsp;|&nbsp; <a href="privacy.html" style="color:#ffbe33;">Privacy Policy</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer Section -->
+
+  <!-- Floating AI Assistant Button -->
+  <button type="button" class="ol-fab-ai" data-toggle="modal" data-target="#aiChatModal" aria-label="Ask AI Assistant">
+    <i class="fa fa-comments" aria-hidden="true"></i>
+    <span>Ask AI</span>
+  </button>
+
+  <!-- Modal: AI Opportunity Summary & Draft Generator -->
+  <div class="modal fade" id="aiSummaryModal" tabindex="-1" role="dialog" aria-labelledby="aiModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+      <div class="modal-content" style="border-radius:16px;overflow:hidden;">
+        <div class="modal-header ol-modal-header">
+          <div>
+            <h5 class="modal-title font-weight-bold mb-0" id="aiModalTitle">AI Summary</h5>
+            <small id="aiModalSubtitle" style="color:#ffbe33;"></small>
+          </div>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3 d-flex flex-wrap" style="gap:8px;">
+            <button type="button" id="btnDraftSop" class="btn btn-sm btn-outline-dark">
+              <i class="fa fa-file-text-o"></i> Draft SOP Outline
+            </button>
+            <button type="button" id="btnDraftCover" class="btn btn-sm btn-outline-dark">
+              <i class="fa fa-envelope-open-o"></i> Draft Cover Letter
+            </button>
+            <button type="button" id="btnDraftEmail" class="btn btn-sm btn-outline-dark">
+              <i class="fa fa-paper-plane-o"></i> Cold Email to Prof/Recruiter
+            </button>
+          </div>
+          <div id="aiModalBody"></div>
+        </div>
+        <div class="modal-footer">
+          <a id="aiModalApplyBtn" href="#" target="_blank" rel="noopener noreferrer" class="ol-action-pill gold">
+            Open Official Portal <i class="fa fa-external-link"></i>
+          </a>
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: User Profile for AI Customization -->
+  <div class="modal fade" id="profileModal" tabindex="-1" role="dialog" aria-labelledby="profileModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+      <div class="modal-content" style="border-radius:16px;overflow:hidden;">
+        <div class="modal-header ol-modal-header">
+          <h5 class="modal-title font-weight-bold" id="profileModalLabel">
+            <i class="fa fa-user-circle mr-2" style="color:#ffbe33;"></i>My Profile (AI Personalization)
+          </h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <form id="profileForm">
+          <div class="modal-body">
+            <p class="small text-muted">
+              Saved privately in your browser’s <code>localStorage</code>. Used by Gemini AI to score, sort, summarize, and tailor applications for you.
+            </p>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="profName">Your Name</label>
+                <input type="text" id="profName" class="form-control" placeholder="e.g. Debnil Pal" />
+              </div>
+              <div class="form-group col-md-6">
+                <label for="profEducation">Education Level</label>
+                <input type="text" id="profEducation" class="form-control" placeholder="e.g. B.Tech, M.Sc, PhD, Working Pro" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="profMajor">Major / Field of Study</label>
+                <input type="text" id="profMajor" class="form-control" placeholder="e.g. Computer Science, Physics, Biotech" />
+              </div>
+              <div class="form-group col-md-3">
+                <label for="profYear">Year / Experience</label>
+                <input type="text" id="profYear" class="form-control" placeholder="e.g. 3rd Year / 2 yrs" />
+              </div>
+              <div class="form-group col-md-3">
+                <label for="profGpa">GPA / % (optional)</label>
+                <input type="text" id="profGpa" class="form-control" placeholder="e.g. 8.9 CGPA" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="profCountry">Current Country</label>
+                <input type="text" id="profCountry" class="form-control" placeholder="India" />
+              </div>
+              <div class="form-group col-md-6">
+                <label for="profRegions">Target Regions (comma-separated)</label>
+                <input type="text" id="profRegions" class="form-control" placeholder="India, Germany, USA, Europe, Remote" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="profSkills">Skills (comma-separated)</label>
+              <input type="text" id="profSkills" class="form-control" placeholder="Python, Machine Learning, Research, React, C++" />
+            </div>
+            <div class="form-group">
+              <label for="profInterests">Interests (comma-separated)</label>
+              <input type="text" id="profInterests" class="form-control" placeholder="AI/ML, Quantum Computing, Robotics, Higher Studies" />
+            </div>
+            <div class="form-group">
+              <label for="profGoals">Career / Academic Goals</label>
+              <textarea id="profGoals" class="form-control" rows="2" placeholder="e.g. Targeting fully funded MS/PhD in Europe or summer research internships at IITs/CERN."></textarea>
+            </div>
+            <div class="form-group mb-0">
+              <label class="d-block font-weight-bold small">Notify &amp; Prioritize Categories:</label>
+              <div class="d-flex flex-wrap" style="gap:14px;">
+                <label class="small mb-0"><input type="checkbox" name="profCategory" value="scholarships" checked /> Scholarships</label>
+                <label class="small mb-0"><input type="checkbox" name="profCategory" value="fellowships" checked /> Fellowships</label>
+                <label class="small mb-0"><input type="checkbox" name="profCategory" value="internships" checked /> Research Internships</label>
+                <label class="small mb-0"><input type="checkbox" name="profCategory" value="jobs" checked /> Company Jobs</label>
+                <label class="small mb-0"><input type="checkbox" name="profCategory" value="higher-studies" checked /> Higher Studies</label>
+                <label class="small mb-0"><input type="checkbox" name="profCategory" value="exams" checked /> Exams</label>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancel</button>
+            <button type="submit" class="ol-action-pill gold">
+              <i class="fa fa-check"></i> Save Profile
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Ask Gemini AI Assistant -->
+  <div class="modal fade" id="aiChatModal" tabindex="-1" role="dialog" aria-labelledby="aiChatModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content" style="border-radius:16px;overflow:hidden;">
+        <div class="modal-header ol-modal-header">
+          <h5 class="modal-title font-weight-bold" id="aiChatModalLabel">
+            <i class="fa fa-magic mr-2" style="color:#ffbe33;"></i>Opportunity Lens AI Assistant
+          </h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div id="aiChatLog" style="height:260px;overflow-y:auto;padding-right:4px;">
+            <div class="ol-ai-output py-2 px-3 small mb-2">
+              Hi! Ask me anything — e.g. <em>"Which fully funded European scholarships fit CS students?"</em> or <em>"How should I prepare for IIT summer research fellowships?"</em>
+            </div>
+          </div>
+          <form id="aiChatForm" class="mt-3 d-flex" style="gap:8px;">
+            <input type="text" id="aiChatInput" class="form-control" placeholder="Ask about scholarships, SOPs, deadlines..." required />
+            <button type="submit" class="ol-action-pill gold">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: AI Cold Email Composer -->
+  <div class="modal fade" id="coldEmailModal" tabindex="-1" role="dialog" aria-labelledby="coldEmailModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+      <div class="modal-content" style="border-radius:16px;overflow:hidden;">
+        <div class="modal-header ol-modal-header">
+          <div>
+            <h5 class="modal-title font-weight-bold mb-0" id="coldEmailModalLabel">AI Cold Email Composer</h5>
+            <small id="coldEmailSubtitle" style="color:#ffbe33;"></small>
+          </div>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="d-flex flex-wrap mb-3" style="gap:8px;">
+            <button type="button" class="btn btn-sm btn-outline-dark" data-email-purpose="internship">Research Internship</button>
+            <button type="button" class="btn btn-sm btn-outline-dark" data-email-purpose="job">Company Job / Referral</button>
+            <button type="button" class="btn btn-sm btn-outline-dark" data-email-purpose="phd">MS / PhD Position</button>
+          </div>
+          <div class="form-group mb-2">
+            <label class="small font-weight-bold mb-1">Subject</label>
+            <input type="text" id="coldEmailSubject" class="form-control form-control-sm" readonly />
+          </div>
+          <div id="coldEmailBody" class="ol-ai-output" style="white-space:pre-wrap;min-height:190px;"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="btnCopyColdEmail" class="ol-action-pill dark"><i class="fa fa-copy"></i> Copy Email</button>
+          <a id="btnOpenMailto" href="#" class="ol-action-pill gold"><i class="fa fa-envelope"></i> Open in Mail App</a>
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>

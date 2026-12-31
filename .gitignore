@@ -1,0 +1,17 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Runtime generated private data
+data/vapid.json
+data/subscriptions.json
+data/scrape-log.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log

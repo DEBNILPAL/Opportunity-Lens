@@ -1,0 +1,44 @@
+{
+  "name": "Opportunity Lens",
+  "short_name": "OppLens",
+  "description": "Daily scholarships, fellowships, research internships, tech jobs, higher studies & exam alerts powered by live scraping, Gemini AI, and instant push notifications. Built & created by Debnil Pal.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#222831",
+  "theme_color": "#222831",
+  "lang": "en",
+  "categories": ["education", "productivity", "business"],
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Scholarships",
+      "url": "/index.html#scholarships",
+      "description": "Browse Indian & global scholarships"
+    },
+    {
+      "name": "Fellowships",
+      "url": "/index.html#fellowships",
+      "description": "Browse research fellowships"
+    },
+    {
+      "name": "Jobs & Internships",
+      "url": "/index.html#jobs",
+      "description": "Browse latest company jobs & research internships"
+    }
+  ]
+}

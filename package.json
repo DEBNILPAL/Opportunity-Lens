@@ -1,0 +1,26 @@
+{
+  "name": "opportunity-lens",
+  "version": "1.0.0",
+  "description": "Opportunity Lens — Daily scholarships, fellowships, research internships, tech jobs, higher studies & exam alerts powered by live scraping, Gemini AI, and Web Push notifications. Built & created by Debnil Pal.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "scrape": "node -e \"require('./src/scraper').runFullScrape({force:true}).then(r => console.log(JSON.stringify(r, null, 2)))\"",
+    "dev": "node --watch server.js"
+  },
+  "author": "Debnil Pal",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "web-push": "^3.6.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
