@@ -987,8 +987,26 @@ html {
     margin-top: 12px;
     flex-wrap: wrap;
   }
+  .ol-notif-wrap {
+    position: static;
+  }
   .ol-notif-dropdown {
-    right: -60px;
+    position: fixed;
+    top: 72px;
+    left: 12px;
+    right: 12px;
+    width: auto;
+    max-width: calc(100vw - 24px);
+    max-height: calc(100vh - 96px);
+    overflow-y: auto;
+    z-index: 1080;
+    border-radius: 14px;
+  }
+  .ol-notif-controls {
+    justify-content: center;
+  }
+  .ol-notif-list {
+    max-height: 50vh;
   }
   .slider_section .detail-box h1 {
     font-size: 2.75rem;

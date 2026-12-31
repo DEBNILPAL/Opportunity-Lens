@@ -280,7 +280,7 @@
       if (badge) {
         badge.textContent = data.aiConfigured
           ? `Gemini AI Active (${data.aiModel})`
-          : 'AI Fallback Ready (Add GEMINI_API_KEY in .env)';
+          : 'Live Tracker & Smart Summaries Active';
       }
       const statTotal = document.getElementById('statTotalOpps');
       if (statTotal) statTotal.textContent = data.totalOpportunities || state.opportunities.length;

@@ -1,7 +1,7 @@
 /* Opportunity Lens Service Worker — Offline PWA + Native Push Notifications
  * Built & Created by Debnil Pal
  */
-const CACHE_NAME = 'opportunity-lens-v4';
+const CACHE_NAME = 'opportunity-lens-v5';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
